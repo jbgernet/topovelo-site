@@ -1,0 +1,85 @@
+/* Topo — Charte graphique et kit de marque — generated from tokens.json */
+:root, [data-theme="papier"] {
+  --ubac: #1b4a4a;
+  --trace: #ec7433;
+  --argile: #a24a2d;
+  --lichen: #9fb8b0;
+  --papier: #f4f1eb;
+  --anthracite: #2b2b2b;
+  --blanc: #ffffff;
+  --fond: var(--papier);
+  --encart: var(--papier);
+  --encart-texte: var(--anthracite);
+  --texte: var(--anthracite);
+  --titre: var(--ubac);
+  --texte-doux: var(--ubac);
+  --accent-texte: var(--argile);
+  --repere: var(--trace);
+  --sur-trace: var(--anthracite);
+  --appel-fond: var(--ubac);
+  --appel-texte: var(--papier);
+  --filet: var(--lichen);
+  --veille: var(--lichen);
+  --focus: var(--ubac);
+  --donnee-1: var(--ubac);
+  --donnee-2: var(--lichen);
+  --donnee-focus: var(--trace);
+  --donnee-alerte: var(--argile);
+}
+[data-theme="ubac"] {
+  --fond: var(--ubac);
+  --encart: var(--lichen);
+  --encart-texte: var(--ubac);
+  --texte: var(--papier);
+  --titre: var(--papier);
+  --texte-doux: var(--lichen);
+  --accent-texte: var(--lichen);
+  --repere: var(--trace);
+  --sur-trace: var(--anthracite);
+  --appel-fond: var(--papier);
+  --appel-texte: var(--ubac);
+  --filet: var(--lichen);
+  --veille: var(--lichen);
+  --focus: var(--trace);
+  --donnee-1: var(--papier);
+  --donnee-2: var(--lichen);
+  --donnee-focus: var(--trace);
+  --donnee-alerte: var(--papier);
+}
+:root {
+  --espace-1: 4px;
+  --espace-2: 8px;
+  --espace-3: 12px;
+  --espace-4: 16px;
+  --espace-6: 24px;
+  --espace-8: 32px;
+  --espace-12: 48px;
+  --espace-16: 64px;
+  --espace-24: 96px;
+  --rayon-0: 0px;
+  --rayon-sm: 6px;
+  --rayon-pilule: 999px;
+  --conteneur: 1200px;
+  --texte-max: 680px;
+  --repere-longueur: 24px;
+  --repere-epaisseur: 6px;
+  --filet-epaisseur: 2px;
+  --bande-photo: 8px;
+  --font-titre: Signika, "Trebuchet MS", sans-serif;
+  --font-texte: "Fira Sans", "Segoe UI", Arial, sans-serif;
+  --font-condense: "Fira Sans Condensed", "Arial Narrow", sans-serif;
+}
+.display { font-family: var(--font-titre); font-size: 64px; line-height: 64px; font-weight: 700; letter-spacing: -0.01em; }
+.h1 { font-family: var(--font-titre); font-size: 48px; line-height: 54px; font-weight: 700; }
+.h2 { font-family: var(--font-titre); font-size: 36px; line-height: 42px; font-weight: 700; }
+.h3 { font-family: var(--font-titre); font-size: 24px; line-height: 30px; font-weight: 700; }
+.sous-titre { font-family: var(--font-titre); font-size: 22px; line-height: 30px; font-weight: 400; }
+.surtitre { font-family: var(--font-titre); font-size: 14px; line-height: 18px; font-weight: 700; letter-spacing: 0.04em; }
+.bouton { font-family: var(--font-titre); font-size: 18px; line-height: 24px; font-weight: 700; }
+.chapo { font-family: var(--font-texte); font-size: 20px; line-height: 30px; font-weight: 400; }
+.corps { font-family: var(--font-texte); font-size: 17px; line-height: 27px; font-weight: 400; }
+.corps-sm { font-family: var(--font-texte); font-size: 15px; line-height: 23px; font-weight: 400; }
+.citation { font-family: var(--font-texte); font-size: 22px; line-height: 32px; font-weight: 400; font-style: italic; }
+.lien { font-family: var(--font-texte); font-size: 17px; line-height: 27px; font-weight: 400; }
+.chiffre { font-family: var(--font-condense); font-size: 48px; line-height: 48px; font-weight: 400; }
+.legende { font-family: var(--font-condense); font-size: 14px; line-height: 20px; font-weight: 400; }
