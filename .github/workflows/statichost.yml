@@ -12,3 +12,9 @@ jobs:
           curl -sS -i -X POST "https://builder.statichost.eu/topovelo" \
             -H "Content-Type: application/json" -H "X-GitHub-Event: push" \
             -d '{"ref":"refs/heads/main","repository":{"clone_url":"https://github.com/jbgernet/topovelo-site.git"}}'
+      - name: Vérifier la version statichost
+        run: |
+          sleep 90
+          for p in / /employeurs/ /contact/ /assets/site.css; do
+            echo "$p : $(curl -s -o /tmp/p -w '%{http_code}' --resolve topovelo.fr:443:95.217.26.94 https://topovelo.fr$p) $(grep -o '<title>[^<]*' /tmp/p | head -1)"
+          done
