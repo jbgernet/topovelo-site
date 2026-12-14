@@ -40,7 +40,7 @@
     f.dataset.tallySrc += '&source=' + encodeURIComponent(src);
   })();
   window.addEventListener('message', function (e) {
-    if (typeof e.data === 'string' && e.data.indexOf('Tally.FormSubmitted') !== -1 && window.umami) umami.track('formulaire-envoi');
+    if (typeof e.data === 'string' && e.data.indexOf('Tally.FormSubmitted') !== -1 ) suivre('formulaire_envoi');
   });
 </script>
 <script async src="https://tally.so/widgets/embed.js" onload="Tally.loadEmbeds()"></script>

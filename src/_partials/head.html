@@ -5,4 +5,12 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="/assets/tokens.css">
 <link rel="stylesheet" href="/assets/site.css">
-<script defer src="https://cloud.umami.is/script.js" data-website-id="{{UMAMI_ID}}" data-domains="topovelo.fr,www.topovelo.fr"></script>
+<script async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+<script>
+  // Événements (clics sur les boutons d'appel, envoi du formulaire) envoyés à Simple Analytics.
+  window.suivre = function (nom) { if (window.sa_event) sa_event(nom); };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest('[data-umami-event]');
+    if (el) suivre(el.getAttribute('data-umami-event').replace(/-/g, '_'));
+  });
+</script>
