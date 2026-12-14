@@ -1,0 +1,14 @@
+name: Publier sur statichost.eu
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  declencher:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Déclencher la construction statichost
+        run: |
+          curl -sS -i -X POST "https://builder.statichost.eu/topovelo" \
+            -H "Content-Type: application/json" -H "X-GitHub-Event: push" \
+            -d '{"ref":"refs/heads/main","repository":{"clone_url":"https://github.com/jbgernet/topovelo-site.git"}}'
