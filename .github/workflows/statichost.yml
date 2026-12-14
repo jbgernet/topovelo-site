@@ -14,8 +14,8 @@ jobs:
             -d '{"ref":"refs/heads/main","repository":{"clone_url":"https://github.com/jbgernet/topovelo-site.git"}}'
       - name: Vérifier la version statichost
         run: |
-          sleep 60
+          sleep 120
           for p in / /employeurs/ /contact/ /assets/site.css; do
-            echo "http $p : $(curl -s -o /tmp/p -w '%{http_code} %{redirect_url}' --max-time 20 --resolve topovelo.fr:80:95.217.26.94 http://topovelo.fr$p) $(grep -o '<title>[^<]*' /tmp/p | head -1)"
-            echo "https $p : $(curl -sk -o /tmp/p -w '%{http_code}' --max-time 20 --resolve topovelo.fr:443:95.217.26.94 https://topovelo.fr$p) $(grep -o '<title>[^<]*' /tmp/p | head -1)"
+            echo "http $p : $(curl -s -o /tmp/p -w '%{http_code} %{redirect_url}' --max-time 20 http://topovelo.fr$p) $(grep -o '<title>[^<]*' /tmp/p | head -1)"
+            echo "https $p : $(curl -s -o /tmp/p -w '%{http_code}' --max-time 20 https://topovelo.fr$p) $(grep -o '<title>[^<]*' /tmp/p | head -1)"
           done
