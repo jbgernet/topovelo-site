@@ -2,7 +2,7 @@
   "SITE_URL": "https://jbgernet.github.io/topovelo-site",
   "CAL_LINK": "jean-baptiste-gernet-g4i9so/30min",
   "UMAMI_ID": "c55450a6-bcb7-4498-a36b-bcfbb4c74dd0",
-  "FORM_ENDPOINT": "A_COMPLETER",
-  "EMAIL": "A_COMPLETER",
+  "FORM_ENDPOINT": "https://formsubmit.co/info@topovelo.fr",
+  "EMAIL": "info@topovelo.fr",
   "BASE_PATH": "/topovelo-site"
 }
