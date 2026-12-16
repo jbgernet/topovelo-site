@@ -1,0 +1,303 @@
+# Interface d'édition (Sveltia CMS) : chaque enregistrement crée un commit sur GitHub,
+# puis le site se reconstruit tout seul sur statichost.eu en une à deux minutes.
+backend:
+  name: github
+  repo: jbgernet/topovelo-site
+  branch: main
+media_folder: src/assets/images
+public_folder: /assets/images
+site_url: https://topovelo.fr
+display_url: https://topovelo.fr
+collections:
+- name: pages
+  label: Pages du site
+  delete: false
+  files:
+  - name: accueil
+    label: Page d'accueil
+    file: content/accueil.json
+    format: json
+    fields:
+    - &id001
+      name: seo
+      label: Référencement (titre de l'onglet, description pour les moteurs de recherche)
+      widget: object
+      collapsed: true
+      fields:
+      - name: titre
+        label: Titre de l'onglet
+        widget: string
+      - name: description
+        label: Description
+        widget: text
+    - name: haut
+      label: Haut de page
+      widget: object
+      collapsed: true
+      fields:
+      - name: titre
+        label: Titre
+        widget: string
+      - name: chapo
+        label: Chapô
+        widget: text
+      - name: bouton
+        label: Texte du bouton
+        widget: string
+    - name: sens
+      label: Le sens
+      widget: object
+      collapsed: true
+      fields:
+      - name: label
+        label: Intertitre
+        widget: string
+      - name: titre
+        label: Titre
+        widget: string
+      - name: texte
+        label: Texte
+        widget: text
+        hint: Une ligne vide crée un nouveau paragraphe. **mot** met en gras, [texte](adresse) crée un lien.
+    - name: pour_qui
+      label: Pour qui
+      widget: object
+      collapsed: true
+      fields:
+      - name: label
+        label: Intertitre
+        widget: string
+      - name: titre
+        label: Titre
+        widget: string
+      - name: cibles
+        label: Cibles
+        widget: list
+        fields:
+        - name: nom
+          label: Nom
+          widget: string
+        - name: texte
+          label: Texte
+          widget: text
+        - name: lien_texte
+          label: Texte du lien
+          widget: string
+        - name: lien
+          label: Adresse du lien
+          widget: string
+          hint: Par exemple /employeurs/ ou /contact/
+    - name: methode
+      label: La méthode
+      widget: object
+      collapsed: true
+      fields:
+      - name: label
+        label: Intertitre
+        widget: string
+      - name: titre
+        label: Titre
+        widget: string
+      - name: texte
+        label: Texte
+        widget: text
+        hint: Une ligne vide crée un nouveau paragraphe. **mot** met en gras, [texte](adresse) crée un lien.
+      - name: verbes
+        label: Les quatre étapes
+        widget: list
+        fields:
+        - name: verbe
+          label: Verbe
+          widget: string
+        - name: texte
+          label: Texte
+          widget: string
+    - name: fondateur
+      label: Le fondateur
+      widget: object
+      collapsed: true
+      fields:
+      - name: label
+        label: Intertitre
+        widget: string
+      - name: titre
+        label: Titre
+        widget: string
+      - name: intro
+        label: Introduction
+        widget: text
+      - name: parcours
+        label: Parcours
+        widget: list
+        fields:
+        - name: titre
+          label: Titre
+          widget: string
+        - name: texte
+          label: Texte
+          widget: text
+      - name: partenaires
+        label: Phrase sur les partenaires
+        widget: text
+    - name: premier_pas
+      label: Premier pas
+      widget: object
+      collapsed: true
+      fields:
+      - name: label
+        label: Intertitre
+        widget: string
+      - name: titre
+        label: Titre
+        widget: string
+      - name: bouton
+        label: Texte du bouton
+        widget: string
+      - name: mention
+        label: Mention sous le bouton
+        widget: string
+  - name: employeurs
+    label: Page Employeurs
+    file: content/employeurs.json
+    format: json
+    fields:
+    - *id001
+    - name: haut
+      label: Haut de page
+      widget: object
+      collapsed: true
+      fields:
+      - name: titre
+        label: Titre
+        widget: string
+      - name: chapo
+        label: Chapô
+        widget: text
+      - name: bouton
+        label: Texte du bouton
+        widget: string
+      - name: mention
+        label: Mention sous le bouton
+        widget: string
+    - name: situation
+      label: Votre situation
+      widget: object
+      collapsed: true
+      fields:
+      - name: label
+        label: Intertitre
+        widget: string
+      - name: titre
+        label: Titre
+        widget: string
+      - name: texte
+        label: Texte
+        widget: text
+        hint: Une ligne vide crée un nouveau paragraphe. **mot** met en gras, [texte](adresse) crée un lien.
+    - name: approche
+      label: L'approche
+      widget: object
+      collapsed: true
+      fields:
+      - name: label
+        label: Intertitre
+        widget: string
+      - name: titre
+        label: Titre
+        widget: string
+      - name: texte
+        label: Texte
+        widget: text
+        hint: Une ligne vide crée un nouveau paragraphe. **mot** met en gras, [texte](adresse) crée un lien.
+      - name: verbes
+        label: Les quatre étapes
+        widget: list
+        fields:
+        - name: verbe
+          label: Verbe
+          widget: string
+        - name: texte
+          label: Texte
+          widget: text
+    - name: exemple
+      label: Exemple de restitution
+      widget: object
+      collapsed: true
+      fields:
+      - name: label
+        label: Intertitre
+        widget: string
+      - name: titre
+        label: Titre
+        widget: string
+      - name: texte
+        label: Texte
+        widget: text
+        hint: Une ligne vide crée un nouveau paragraphe. **mot** met en gras, [texte](adresse) crée un lien. Le graphique se modifie dans le code.
+    - name: offre
+      label: L'offre
+      widget: object
+      collapsed: true
+      fields:
+      - name: label
+        label: Intertitre
+        widget: string
+      - name: titre
+        label: Titre
+        widget: string
+      - name: texte
+        label: Texte
+        widget: text
+        hint: Une ligne vide crée un nouveau paragraphe. **mot** met en gras, [texte](adresse) crée un lien.
+      - name: formats
+        label: Formules
+        widget: list
+        fields:
+        - name: nom
+          label: Nom
+          widget: string
+        - name: texte
+          label: Description
+          widget: text
+          hint: Gardez des longueurs proches pour que les deux blocs restent alignés.
+        - name: prix
+          label: Prix
+          widget: string
+    - name: fondateur
+      label: Le fondateur
+      widget: object
+      collapsed: true
+      fields:
+      - name: label
+        label: Intertitre
+        widget: string
+      - name: titre
+        label: Titre
+        widget: string
+      - name: texte
+        label: Texte
+        widget: text
+        hint: Une ligne vide crée un nouveau paragraphe. **mot** met en gras, [texte](adresse) crée un lien.
+      - name: phrase
+        label: Phrase de droite
+        widget: text
+    - name: premier_pas
+      label: Premier pas
+      widget: object
+      collapsed: true
+      fields:
+      - name: label
+        label: Intertitre
+        widget: string
+      - name: titre
+        label: Titre
+        widget: string
+      - name: texte
+        label: Texte
+        widget: text
+      - name: bouton
+        label: Texte du bouton
+        widget: string
+      - name: mention
+        label: Mention sous le bouton
+        widget: string

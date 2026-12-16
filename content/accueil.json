@@ -1,0 +1,85 @@
+{
+  "seo": {
+    "titre": "Topo, stratégies vélo | Jean-Baptiste Gernet",
+    "description": "Topo aide les employeurs, les collectivités et les associations à passer de l'intention à l'action sur le vélo : savoir quoi faire, pour qui, dans quel ordre et à quelles conditions."
+  },
+  "haut": {
+    "titre": "Passer de l'intention à l'action.",
+    "chapo": "Les bienfaits individuels et collectifs du vélo sont reconnus. Mais de l'intention au plan d'action déployé, il y a un chemin à trouver. Topo aide les organisations à savoir quoi faire, pour qui, dans quel ordre et à quelles conditions.",
+    "bouton": "Laissez un message pour en parler"
+  },
+  "sens": {
+    "label": "Le sens",
+    "titre": "« Tous les trajets ne peuvent pas se faire à vélo ». Et alors ?",
+    "texte": "Dans une discussion entre proches, dans une réunion publique, entre décideurs, dès qu'on parle de vélo, les mêmes remarques reviennent : « tout le monde ne peut pas faire de vélo », « tous les trajets ne peuvent pas se faire à vélo ». Et alors ?\n\nCes remarques ferment la discussion, paralysent l'action. Le vrai point est ailleurs : cerner le potentiel du vélo, puis l'activer. Si tous les trajets pertinents, à commencer par ceux de moins de 5 km, se faisaient à vélo, le changement serait déjà considérable. Si toutes les personnes qui sont prêtes à essayer le vélo étaient accompagnées, beaucoup en feraient une habitude.\n\nSe mettre au vélo dépend de trois choses : des conditions d'accès (un vélo adapté, un itinéraire sûr, un endroit où le garer), des compétences (rouler en ville, organiser son trajet), la façon dont on envisage ses déplacements entre habitudes et envies. Avec le bon vélo pour chacune et chacun, et un accompagnement pour apprendre et gagner en autonomie, ces trois leviers s'ouvrent à bien plus de monde qu'on ne le pense.\n\nC'est le sens de Topo : aider les organisations qui veulent développer le vélo à cerner ce potentiel, à cibler les bons trajets, et à donner aux personnes le pouvoir de mieux se déplacer, quel que soit leur milieu."
+  },
+  "pour_qui": {
+    "label": "Pour qui",
+    "titre": "Trois façons de faire avancer le vélo.",
+    "cibles": [
+      {
+        "nom": "Employeurs",
+        "texte": "Vélo en entreprise, par où commencer ? Du diagnostic vélo de votre site au plan d'action priorisé.",
+        "lien_texte": "Découvrir l'offre employeurs",
+        "lien": "/employeurs/"
+      },
+      {
+        "nom": "Collectivités",
+        "texte": "Un objectif de part modale, et maintenant ? Quels trajets viser, pour quels publics, avec quelles actions et quel budget. Avec le regard d'un ancien élu.",
+        "lien_texte": "En parler",
+        "lien": "/contact/"
+      },
+      {
+        "nom": "Secteur non lucratif",
+        "texte": "Des preuves solides pour votre plaidoyer. Des études rigoureuses, de la donnée et la diffusion de connaissances jusqu'aux recommandations.",
+        "lien_texte": "En parler",
+        "lien": "/contact/"
+      }
+    ]
+  },
+  "methode": {
+    "label": "La méthode",
+    "titre": "Écouter, mesurer, comprendre, planifier.",
+    "texte": "Écouter les personnes concernées, mesurer la réalité des déplacements, comprendre ce qui freine et ce qui peut changer, puis planifier des actions chiffrées. Selon votre besoin, les quatre étapes s'enchaînent ou sont activées séparément.",
+    "verbes": [
+      {
+        "verbe": "Écouter",
+        "texte": "Les personnes concernées."
+      },
+      {
+        "verbe": "Mesurer",
+        "texte": "La réalité des déplacements."
+      },
+      {
+        "verbe": "Comprendre",
+        "texte": "Ce qui freine et ce qui peut changer."
+      },
+      {
+        "verbe": "Planifier",
+        "texte": "Des actions chiffrées."
+      }
+    ]
+  },
+  "fondateur": {
+    "label": "Le fondateur",
+    "titre": "Jean-Baptiste Gernet, fondateur de Topo.",
+    "intro": "Il a plus de 10 ans d'expérience dans le monde du vélo. Côté décision comme côté usagers, il connaît les deux faces du sujet.",
+    "parcours": [
+      {
+        "titre": "Élu local à Strasbourg",
+        "texte": "Il y a porté le développement du vélo et la conquête de nouveaux publics."
+      },
+      {
+        "titre": "Cinq ans à la Fédération des Usagères et usagers de la Bicyclette",
+        "texte": "Formateur, chef de projet d'Objectif Employeur Pro-Vélo (plus de 4 200 sites inscrits et plus de 1 000 employeurs labellisés), puis responsable de l'expertise."
+      }
+    ],
+    "partenaires": "Selon les missions, Topo s'associe à des partenaires spécialisés."
+  },
+  "premier_pas": {
+    "label": "Premier pas",
+    "titre": "30 minutes pour parler de votre projet avec Jean-Baptiste Gernet.",
+    "bouton": "Réservez votre échange en visio",
+    "mention": "Échange offert de 30 minutes, sans engagement."
+  }
+}

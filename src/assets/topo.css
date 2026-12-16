@@ -1,6 +1,7 @@
 
 :root{color-scheme:light;--ubac:#1B4A4A;--trace:#EC7433;--argile:#A24A2D;--lichen:#9FB8B0;--papier:#F4F1EB;--ink:#2B2B2B}
-*{box-sizing:border-box;min-width:0}
+*,*::before,*::after{box-sizing:border-box}
+*{min-width:0}
 body{margin:0;background:var(--papier);color:var(--ink);font:17px/1.6 "Fira Sans",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:Signika,"Fira Sans",sans-serif;font-weight:700;line-height:1.08;margin:0;color:inherit}
 a{color:inherit}
@@ -26,14 +27,16 @@ nav .btn{padding:10px 16px;min-height:44px;font-size:16px}
 
 /* Parcours */
 .parcours{position:relative}
-.parcours::before{content:"";position:absolute;z-index:1;left:calc(max(5vw,16px) + 15px);top:0;bottom:0;width:6px;background:var(--trace)}
-@media(min-width:1340px){.parcours::before{left:calc((100vw - 1240px)/2 + max(5vw,16px) + 15px)}}
-.etape{position:relative;padding-block:clamp(48px,7vw,96px)}
-.etape > .w{padding-left:calc(max(5vw,16px) + 72px)}
-.etape > .w::before{content:"";position:absolute;z-index:2;left:calc(max(5vw,16px) + 4px);top:clamp(52px,7.4vw,102px);width:28px;height:28px;border-radius:50%;background:var(--papier);border:6px solid var(--trace)}
-@media(min-width:1340px){.etape > .w::before{left:calc((100vw - 1240px)/2 + max(5vw,16px) + 4px)}}
+.etape{position:relative;padding-block:var(--pad)}
+.parcours{--pad:clamp(48px,7vw,96px);--g:max(5vw,16px);--fs-km:clamp(20px,1.8vw,24px)}
+.etape > .w{position:relative;display:flow-root;padding-left:calc(var(--g) + 72px)}
+/* Tracé : un segment par section, posé dans le conteneur, donc aligné quelle que soit la barre de défilement */
+.etape > .w{--axe:calc(var(--g) + 18px);--yrond:calc(var(--fs-km) * .6)}
+/* Un seul axe (--axe) pour le trait et le rond : chacun est centré dessus par translate(-50%), sans calcul de bord */
+.etape > .w::after{content:"";position:absolute;z-index:1;left:var(--axe);transform:translateX(-50%);top:calc(-1 * var(--pad));bottom:calc(-1 * var(--pad));width:6px;background:var(--trace)}
+.etape > .w::before{content:"";position:absolute;z-index:2;left:var(--axe);top:var(--yrond);transform:translate(-50%,-50%);width:28px;height:28px;border-radius:50%;background:var(--papier);border:6px solid var(--trace)}
 .etape h2{font-size:clamp(30px,3.6vw,46px);color:var(--ubac);max-width:22ch}
-.km{font:700 clamp(20px,1.8vw,24px)/1.2 Signika,sans-serif;color:var(--argile);margin:0 0 12px}
+.km{font:700 var(--fs-km)/1.2 Signika,sans-serif;color:var(--argile);margin:0 0 12px}
 .etape p{max-width:62ch}
 .sombre{background:var(--ubac);color:var(--papier)}
 .sombre h2{color:var(--papier)}.sombre .km{color:var(--lichen)}
@@ -73,7 +76,7 @@ nav .btn{padding:10px 16px;min-height:44px;font-size:16px}
 
 .arrivee{position:relative;overflow:hidden}
 .arrivee svg{position:absolute;right:0;bottom:0;width:min(520px,70vw);opacity:.9}
-.arrivee .w > *{position:relative}
+.arrivee .w > *:not(svg){position:relative;z-index:2}
 footer{background:var(--ubac);color:var(--papier);padding-block:36px;font-size:15px}
 footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
 footer img{height:40px}
@@ -121,3 +124,13 @@ nav .btn{white-space:nowrap}
 .formats div{display:flex;flex-direction:column}
 .formats p{min-height:4.8em;flex:1}
 .formats{max-width:860px}
+
+/* Reprise du 17/12 */
+.hero svg.carte{-webkit-mask-image:linear-gradient(to right,transparent 0,transparent 38%,#000 62%);mask-image:linear-gradient(to right,transparent 0,transparent 38%,#000 62%)}
+@media(max-width:900px){.hero svg.carte{display:none}}
+.hero nav{position:relative;z-index:2}
+.qui > *, .qui p, .qui ul{margin-top:0}
+.qui li:first-child{margin-top:0}
+.qui{align-items:start}
+.arrivee > .w::after{bottom:auto;height:calc(var(--pad) + var(--yrond))}
+.btn{flex-wrap:wrap}

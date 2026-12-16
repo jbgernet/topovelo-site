@@ -1,12 +1,13 @@
+{{@ employeurs}}
 <!doctype html>
 <html lang="fr">
 <head>
 {{> head_a}}
-<title>Vélo en entreprise : par où commencer ? | Topo, stratégies vélo</title>
-<meta name="description" content="Diagnostic mobilité vélo et plan d'action chiffré pour les sites de 50 personnes et plus. Premier appel de 30 minutes offert.">
+<title>{{= seo.titre}}</title>
+<meta name="description" content="{{= seo.description}}">
 <link rel="canonical" href="{{SITE_URL}}/employeurs/">
-<meta property="og:title" content="Vélo en entreprise : par où commencer ?">
-<meta property="og:description" content="Diagnostic mobilité vélo et plan d'action chiffré pour les sites de 50 personnes et plus. Premier appel de 30 minutes offert.">
+<meta property="og:title" content="{{= haut.titre}}">
+<meta property="og:description" content="{{= seo.description}}">
 <meta property="og:url" content="{{SITE_URL}}/employeurs/">
 <meta property="og:type" content="website">
 </head>
@@ -17,40 +18,37 @@
     {{> nav_sous}}
     <div class="texte">
       <p class="ariane"><a href="/">Accueil</a><span>›</span>Employeurs</p>
-      <h1>Vélo en entreprise&nbsp;: par où commencer&nbsp;?</h1>
-      <p class="chapo">Votre direction sait que le vélo peut faire du bien : à vos équipes, au fonctionnement quotidien de votre site, à votre territoire. Reste à savoir quoi faire, pour qui, dans quel ordre et à quel coût.</p>
-      <a class="btn" href="/contact/" data-umami-event="cta-appel">Réservez votre échange en visio pour voir ensemble par où commencer →</a>
-      <p class="mention">Échange offert de 30 minutes, sans engagement.</p>
+      <h1>{{= haut.titre}}</h1>
+      <p class="chapo">{{= haut.chapo}}</p>
+      <a class="btn" href="/contact/" data-umami-event="cta-appel">{{= haut.bouton}} →</a>
+      <p class="mention">{{= haut.mention}}</p>
     </div>
   </div>
 </header>
 
 <main class="parcours" id="contenu">
   <section class="etape sombre" style="background:#174040"><div class="w">
-    <p class="km">Votre situation</p>
-    <h2>À partir de 50 personnes, le vélo n'est plus un sujet anecdotique.</h2>
-    <p>Un parking saturé, des collègues qui habitent à quelques kilomètres et viennent pourtant en voiture. Dans les grandes agglomérations, la mobilité fait aussi partie des négociations annuelles, et un site de 50 personnes ou plus doit, à défaut d'accord, établir un plan de mobilité. Le sujet arrive alors sur le bureau d'une personne référente, à la RSE ou aux RH, qui a déjà beaucoup d'autres dossiers et pas toujours les connaissances ou le temps pour celui-ci. Topo vous aide à tracer le chemin.</p>
+    <p class="km">{{= situation.label}}</p>
+    <h2>{{= situation.titre}}</h2>
+    {{= situation.texte|md}}
   </div></section>
 
   <section class="etape" id="approche"><div class="w">
-    <p class="km">L'approche</p>
-    <h2>Partir des trajets réels de vos équipes, pas d'une moyenne.</h2>
-    <p>Ce qui met les gens à vélo, ce n'est pas une moyenne : ce sont des habitudes, un mode de vie, des contraintes très concrètes. Des conditions d'accès (un itinéraire sûr, un endroit où garer son vélo), des compétences (rouler en ville, organiser son trajet), la façon dont on envisage ses déplacements : tout cela se joue personne par personne, trajet par trajet.</p>
-    <p>Le diagnostic Topo part donc de la réalité de vos équipes : écouter leurs aspirations et leurs freins, mesurer ce qui est possible depuis votre site, comprendre qui peut changer sa manière de se déplacer, et pourquoi. Puis planifier avec vous des actions adaptées à votre contexte, chiffrées, qui seront ainsi portées plus facilement par une personne chez vous.</p>
+    <p class="km">{{= approche.label}}</p>
+    <h2>{{= approche.titre}}</h2>
+    {{= approche.texte|md}}
     <ul class="verbes">
-      <li><b>Écouter</b>Questionnaire et entretiens, en leurs mots.</li>
-      <li><b>Mesurer</b>Distances, itinéraires, stationnement, offre de transport.</li>
-      <li><b>Comprendre</b>Des profils concrets de personnes prêtes à changer, et ce qui leur manque : des conditions d'accès, un accompagnement, un service.</li>
-      <li><b>Planifier</b>Des actions chiffrées, chacune avec une personne pilote.</li>
+      {{#each approche.verbes}}<li><b>{{.verbe}}</b>{{.texte}}</li>
+      {{/each}}
     </ul>
   </div></section>
 
   <section class="etape lichen"><div class="w">
-    <p class="km">Exemple de restitution</p>
+    <p class="km">{{= exemple.label}}</p>
     <div class="diag">
       <div>
-        <h2>Des chiffres qui disent par où commencer.</h2>
-        <p>Le diagnostic ne compte pas simplement les cyclistes ou les automobilistes. Il repère les personnes qui pourraient changer, et ce qui les en empêche aujourd'hui. C'est là que se trouvent vos premières actions et vos premières victoires.</p>
+        <h2>{{= exemple.titre}}</h2>
+        {{= exemple.texte|md}}
       </div>
       <figure class="fiche" style="margin:0">
         <small>Exemple fictif, site tertiaire de 43 personnes, Schiltigheim (67)</small>
@@ -67,33 +65,32 @@
   </div></section>
 
   <section class="etape" id="offre"><div class="w">
-    <p class="km">L'offre</p>
-    <h2>S'arrêter au diagnostic, ou aller jusqu'au plan d'action.</h2>
-    <p>Le diagnostic vous dit où vous en êtes et par où commencer. Le plan d'action transforme ces priorités en une feuille de route que votre équipe pourra porter plus facilement.</p>
+    <p class="km">{{= offre.label}}</p>
+    <h2>{{= offre.titre}}</h2>
+    {{= offre.texte|md}}
     <div class="formats">
-      <div><h3>Diagnostic mobilité vélo</h3><p>Accessibilité de votre site, habitudes de déplacement, profils des cyclistes actuels et potentiels, restitution avec les priorités.</p><span class="prix">À partir de 1&nbsp;250&nbsp;€&nbsp;HT</span></div>
-      <div><h3>Diagnostic et plan d'action</h3><p>Le diagnostic, puis des actions chiffrées, chacune avec une personne pilote, un indicateur et une date.</p><span class="prix">À partir de 3&nbsp;500&nbsp;€&nbsp;HT</span></div>
+      {{#each offre.formats}}<div><h3>{{.nom}}</h3><p>{{.texte}}</p><span class="prix">{{.prix}}</span></div>
+      {{/each}}
     </div>
   </div></section>
 
   <section class="etape sombre" id="fondateur"><div class="w">
-    <p class="km">Le fondateur</p>
-    <h2>Jean-Baptiste Gernet, fondateur de Topo, a connu les deux côtés de la décision.</h2>
+    <p class="km">{{= fondateur.label}}</p>
+    <h2>{{= fondateur.titre}}</h2>
     <div class="qui">
-      <div>
-        <p>Élu local à Strasbourg (2014-2020), métropole pionnière en matière de vélo, il y a piloté le développement du vélo et la conquête de nouveaux publics. Il a ensuite travaillé cinq ans à la Fédération des Usagères et usagers de la Bicyclette, comme formateur, chef de projet d'Objectif Employeur Pro-Vélo, puis responsable de l'expertise. Il connaît la décision de l'intérieur et la réalité de celles et ceux qui pédalent.</p>
-      </div>
-      <p style="font-size:19px;margin-top:0">Topo ne décide pas à votre place. Il vous aide à passer de « quels leviers sont les plus efficaces&nbsp;? » à « je sais quoi faire en premier ».</p>
+      <div>{{= fondateur.texte|md}}</div>
+      <p style="font-size:19px">{{= fondateur.phrase}}</p>
     </div>
   </div></section>
 
   <section class="etape arrivee" id="contact">
     <svg viewBox="0 0 520 300" aria-hidden="true"><g fill="none" stroke="#9FB8B0" stroke-width="1.4"><path d="M120 300c40-80 140-120 240-110s140-60 160-110"/><path d="M200 300c30-60 110-90 190-80s110-40 130-90"/><path d="M290 300c20-40 80-60 140-50s70-30 90-60"/></g></svg>
     <div class="w">
-      <p class="km">Premier pas</p>
-      <h2>30 minutes pour parler de votre situation avec Jean-Baptiste Gernet.</h2>
-      <p>Il écoute où vous en êtes, puis vous donne des premières pistes concrètes pour savoir par où démarrer. À quoi pourrait ressembler un diagnostic mobilité vélo pour votre site&nbsp;?</p>
-      {{> appel_a}}
+      <p class="km">{{= premier_pas.label}}</p>
+      <h2>{{= premier_pas.titre}}</h2>
+      <p>{{= premier_pas.texte}}</p>
+      <a class="btn" href="/contact/" data-umami-event="cta-appel">{{= premier_pas.bouton}} →</a>
+      <p class="mention">{{= premier_pas.mention}}</p>
     </div>
   </section>
 </main>

@@ -1,0 +1,75 @@
+{
+  "seo": {
+    "titre": "Vélo en entreprise : par où commencer ? | Topo, stratégies vélo",
+    "description": "Diagnostic mobilité vélo et plan d'action chiffré pour les sites de 50 personnes et plus. Premier appel de 30 minutes offert."
+  },
+  "haut": {
+    "titre": "Vélo en entreprise : par où commencer ?",
+    "chapo": "Votre direction sait que le vélo peut faire du bien : à vos équipes, au fonctionnement quotidien de votre site, à votre territoire. Reste à savoir quoi faire, pour qui, dans quel ordre et à quel coût.",
+    "bouton": "Réservez votre échange en visio pour voir ensemble par où commencer",
+    "mention": "Échange offert de 30 minutes, sans engagement."
+  },
+  "situation": {
+    "label": "Votre situation",
+    "titre": "À partir de 50 personnes, le vélo n'est plus un sujet anecdotique.",
+    "texte": "Un parking saturé, des collègues qui habitent à quelques kilomètres et viennent pourtant en voiture. Dans les grandes agglomérations, la mobilité fait aussi partie des négociations annuelles, et un site de 50 personnes ou plus doit, à défaut d'accord, établir un plan de mobilité. Le sujet arrive alors sur le bureau d'une personne référente, à la RSE ou aux RH, qui a déjà beaucoup d'autres dossiers et pas toujours les connaissances ou le temps pour celui-ci. Topo vous aide à tracer le chemin."
+  },
+  "approche": {
+    "label": "L'approche",
+    "titre": "Partir des trajets réels de vos équipes, pas d'une moyenne.",
+    "texte": "Ce qui met les gens à vélo, ce n'est pas une moyenne : ce sont des habitudes, un mode de vie, des contraintes très concrètes. Des conditions d'accès (un itinéraire sûr, un endroit où garer son vélo), des compétences (rouler en ville, organiser son trajet), la façon dont on envisage ses déplacements : tout cela se joue personne par personne, trajet par trajet.\n\nLe diagnostic Topo part donc de la réalité de vos équipes : écouter leurs aspirations et leurs freins, mesurer ce qui est possible depuis votre site, comprendre qui peut changer sa manière de se déplacer, et pourquoi. Puis planifier avec vous des actions adaptées à votre contexte, chiffrées, qui seront ainsi portées plus facilement par une personne chez vous.",
+    "verbes": [
+      {
+        "verbe": "Écouter",
+        "texte": "Questionnaire et entretiens, en leurs mots."
+      },
+      {
+        "verbe": "Mesurer",
+        "texte": "Distances, itinéraires, stationnement, offre de transport."
+      },
+      {
+        "verbe": "Comprendre",
+        "texte": "Des profils concrets de personnes prêtes à changer, et ce qui leur manque : des conditions d'accès, un accompagnement, un service."
+      },
+      {
+        "verbe": "Planifier",
+        "texte": "Des actions chiffrées, chacune avec une personne pilote."
+      }
+    ]
+  },
+  "exemple": {
+    "label": "Exemple de restitution",
+    "titre": "Des chiffres qui disent par où commencer.",
+    "texte": "Le diagnostic ne compte pas simplement les cyclistes ou les automobilistes. Il repère les personnes qui pourraient changer, et ce qui les en empêche aujourd'hui. C'est là que se trouvent vos premières actions et vos premières victoires."
+  },
+  "offre": {
+    "label": "L'offre",
+    "titre": "S'arrêter au diagnostic, ou aller jusqu'au plan d'action.",
+    "texte": "Le diagnostic vous dit où vous en êtes et par où commencer. Le plan d'action transforme ces priorités en une feuille de route que votre équipe pourra porter plus facilement.",
+    "formats": [
+      {
+        "nom": "Diagnostic mobilité vélo",
+        "texte": "Accessibilité de votre site, habitudes de déplacement, profils des cyclistes actuels et potentiels, restitution avec les priorités.",
+        "prix": "À partir de 1 250 € HT"
+      },
+      {
+        "nom": "Diagnostic et plan d'action",
+        "texte": "Le diagnostic, puis des actions chiffrées, chacune avec une personne pilote, un indicateur et une date.",
+        "prix": "À partir de 3 500 € HT"
+      }
+    ]
+  },
+  "fondateur": {
+    "label": "Le fondateur",
+    "titre": "Jean-Baptiste Gernet, fondateur de Topo, a connu les deux côtés de la décision.",
+    "texte": "Élu local à Strasbourg (2014-2020), métropole pionnière en matière de vélo, il y a piloté le développement du vélo et la conquête de nouveaux publics. Il a ensuite travaillé cinq ans à la Fédération des Usagères et usagers de la Bicyclette, comme formateur, chef de projet d'Objectif Employeur Pro-Vélo, puis responsable de l'expertise. Il connaît la décision de l'intérieur et la réalité de celles et ceux qui pédalent.",
+    "phrase": "Topo ne décide pas à votre place. Il vous aide à passer de « quels leviers sont les plus efficaces ? » à « je sais quoi faire en premier »."
+  },
+  "premier_pas": {
+    "label": "Premier pas",
+    "titre": "30 minutes pour parler de votre situation avec Jean-Baptiste Gernet.",
+    "texte": "Il écoute où vous en êtes, puis vous donne des premières pistes concrètes pour savoir par où démarrer. À quoi pourrait ressembler un diagnostic mobilité vélo pour votre site ?",
+    "bouton": "Réservez votre échange en visio",
+    "mention": "Échange offert de 30 minutes, sans engagement."
+  }
+}
