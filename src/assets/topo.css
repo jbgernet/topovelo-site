@@ -1,0 +1,103 @@
+
+:root{color-scheme:light;--ubac:#1B4A4A;--trace:#EC7433;--argile:#A24A2D;--lichen:#9FB8B0;--papier:#F4F1EB;--ink:#2B2B2B}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--papier);color:var(--ink);font:17px/1.6 "Fira Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Signika,"Fira Sans",sans-serif;font-weight:700;line-height:1.08;margin:0;color:inherit}
+a{color:inherit}
+.w{max-width:1240px;margin:0 auto;padding-inline:max(5vw,16px)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--trace);color:var(--ubac);font:700 17px Signika,sans-serif;padding:14px 22px;text-decoration:none;min-height:48px}
+.btn:hover{background:#f28a50}
+.mention{font:15px "Fira Sans Condensed",sans-serif;opacity:.85;margin-top:10px}
+
+/* En-tête + carte */
+.hero{background:var(--ubac);color:var(--papier);position:relative;overflow:hidden}
+.hero svg.carte{position:absolute;inset:0;width:100%;height:100%}
+nav{position:relative;display:flex;justify-content:space-between;align-items:center;padding-block:22px;gap:16px}
+nav img{height:44px}
+nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font-size:16px;align-items:center}
+nav ul a{text-decoration:none}
+nav .btn{padding:10px 16px;min-height:44px;font-size:16px}
+.hero .w{position:relative}
+.hero .texte{padding:clamp(48px,9vw,130px) 0 clamp(64px,12vw,170px);max-width:620px}
+.hero h1{font-size:clamp(38px,5.6vw,68px)}
+.hero p.chapo{font-size:19px;margin:24px 0 32px;max-width:34em}
+.depart{font:500 15px "Fira Sans Condensed",sans-serif;color:var(--lichen);margin-bottom:18px;display:flex;gap:10px;align-items:center}
+.depart i{width:14px;height:14px;border-radius:50%;background:var(--trace);box-shadow:0 0 0 4px rgba(236,116,51,.3)}
+
+/* Parcours */
+.parcours{position:relative}
+.parcours::before{content:"";position:absolute;z-index:1;left:calc(max(5vw,16px) + 15px);top:0;bottom:0;width:6px;background:var(--trace)}
+@media(min-width:1340px){.parcours::before{left:calc((100vw - 1240px)/2 + max(5vw,16px) + 15px)}}
+.etape{position:relative;padding-block:clamp(48px,7vw,96px)}
+.etape > .w{padding-left:calc(max(5vw,16px) + 72px)}
+.etape > .w::before{content:"";position:absolute;z-index:2;left:calc(max(5vw,16px) + 4px);top:clamp(52px,7.4vw,102px);width:28px;height:28px;border-radius:50%;background:var(--papier);border:6px solid var(--trace)}
+@media(min-width:1340px){.etape > .w::before{left:calc((100vw - 1240px)/2 + max(5vw,16px) + 4px)}}
+.etape h2{font-size:clamp(30px,3.6vw,46px);color:var(--ubac);max-width:22ch}
+.km{font:500 15px "Fira Sans Condensed",sans-serif;color:var(--argile);margin-bottom:10px}
+.etape p{max-width:62ch}
+.sombre{background:var(--ubac);color:var(--papier)}
+.sombre h2{color:var(--papier)}.sombre .km{color:var(--lichen)}
+.sombre .w::before{background:var(--ubac)}
+.lichen{background:var(--lichen)}
+.lichen .km{color:var(--ubac)}
+
+.situ{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:0;margin-top:36px;border-top:1px solid rgba(244,241,235,.3)}
+.situ p{margin:0;padding:20px 24px 20px 0;border-bottom:1px solid rgba(244,241,235,.3);font-size:18px}
+
+.troncons{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:28px;margin-top:40px}
+.troncons div{border-top:4px solid var(--ubac);padding-top:16px}
+.troncons h3{font-size:24px;color:var(--ubac);margin-bottom:8px}
+.troncons p{margin:0;font-size:16px}
+
+.diag{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,64px);align-items:center;margin-top:8px}
+@media(max-width:860px){.diag{grid-template-columns:1fr}}
+.fiche{background:var(--papier);padding:clamp(20px,3vw,36px)}
+.fiche small{font:14px "Fira Sans Condensed",sans-serif;color:var(--argile)}
+.fiche h3{font-size:24px;color:var(--ubac);margin:8px 0 22px}
+.barre{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);gap:14px;align-items:center;margin-bottom:10px;font-size:15px}
+.barre div{background:#e4e0d6;height:30px}
+.barre b{display:block;height:100%;background:var(--lichen);color:var(--ubac);font:500 15px "Fira Sans Condensed";text-align:right;padding:5px 8px}
+.barre.f b{background:var(--trace)}
+@media(max-width:520px){.barre{grid-template-columns:1fr;gap:4px}}
+.note{font:14px "Fira Sans Condensed";margin-top:14px;color:var(--ubac)}
+
+.formats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:32px;margin-top:36px}
+.formats div{border-left:4px solid var(--ubac);padding-left:22px}
+.formats h3{font-size:26px;color:var(--ubac);margin-bottom:10px}
+.formats ul{margin:0;padding-left:18px}
+.label{margin-top:32px;padding:22px 26px;background:var(--ubac);color:var(--papier);max-width:760px}
+
+.qui{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);margin-top:30px}
+@media(max-width:860px){.qui{grid-template-columns:1fr}}
+.qui dl{margin:0}.qui dt{font:700 19px Signika;margin-top:18px}.qui dd{margin:4px 0 0}
+
+.arrivee{position:relative;overflow:hidden}
+.arrivee svg{position:absolute;right:0;bottom:0;width:min(520px,70vw);opacity:.9}
+.arrivee .w{position:relative}
+footer{background:var(--ubac);color:var(--papier);padding-block:36px;font-size:15px}
+footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer img{height:40px}
+@media(max-width:700px){nav ul li:not(:last-child){display:none}.hero svg.carte{opacity:.3}}
+
+nav a.logo{display:flex}
+.chapo{font-size:19px}
+.etape h2 + p{margin-top:22px}
+.citation{margin:32px 0 0;padding-left:22px;border-left:4px solid var(--trace);font:700 clamp(22px,2.4vw,28px)/1.3 Signika,sans-serif;color:var(--ubac);max-width:34em}
+.citation cite{display:block;margin-top:10px;font:400 16px "Fira Sans",sans-serif;font-style:normal;color:var(--ink)}
+.cibles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px;margin-top:36px}
+.cibles a{display:block;text-decoration:none;border-top:4px solid var(--trace);padding-top:16px}
+.cibles h3{font-size:24px;margin-bottom:6px}
+.cibles p{margin:0 0 12px}
+.cibles .suite{font:500 16px "Fira Sans Condensed";color:var(--lichen)}
+.cibles a:hover .suite{color:var(--trace)}
+.prix{display:block;margin-top:12px;font:700 20px Signika;color:var(--argile)}
+.formats p{margin:0}
+.etape ul.verbes{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:28px}
+.verbes li{border-top:4px solid var(--ubac);padding-top:14px;font-size:16px}
+.verbes b{display:block;font:700 24px Signika;color:var(--ubac);margin-bottom:6px}
+.qui ul{margin:0;padding:0;list-style:none}.qui li{margin-top:18px}.qui li b{display:block;font:700 19px Signika}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--trace);outline-offset:3px}
+.saut{position:absolute;left:-9999px}.saut:focus{left:16px;top:16px;z-index:10;background:var(--papier);color:var(--ubac);padding:8px 12px}
+footer a{color:inherit}
+footer .badge-stats img{display:block}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}

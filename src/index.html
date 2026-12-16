@@ -1,107 +1,84 @@
 <!doctype html>
 <html lang="fr">
 <head>
-{{> head}}
+{{> head_a}}
 <title>Topo, stratégies vélo | Jean-Baptiste Gernet</title>
-<meta name="description" content="Topo aide les employeurs, les collectivités et les associations à passer de la conviction à l'action sur le vélo : savoir quoi faire, pour qui, dans quel ordre et à quel coût.">
+<meta name="description" content="Topo aide les employeurs, les collectivités et les associations à passer de l'intention à l'action sur le vélo : savoir quoi faire, pour qui, dans quel ordre et à quelles conditions.">
 <link rel="canonical" href="{{SITE_URL}}/">
 <meta property="og:title" content="Topo, stratégies vélo">
-<meta property="og:description" content="Savoir quoi faire pour le vélo, pour qui, dans quel ordre et à quel coût.">
+<meta property="og:description" content="Passer de l'intention à l'action sur le vélo : quoi faire, pour qui, dans quel ordre et à quelles conditions.">
 <meta property="og:url" content="{{SITE_URL}}/">
 <meta property="og:type" content="website">
 </head>
 <body>
-{{> entete}}
-<main id="contenu">
-
-<section class="hero section">
-  <div class="conteneur deux-col">
-    <div>
-      <p class="surtitre"><span class="repere"></span>Stratégies vélo</p>
-      <h1 class="display">Passer de la conviction à l'action.</h1>
-      <p class="chapo">Le vélo est de plus en plus reconnu, mais son potentiel reste souvent inexploité. Et si, pour commencer, les trajets de moins de 5 km se faisaient à vélo&nbsp;? Topo aide les organisations à savoir quoi faire, pour qui, dans quel ordre et à quel coût.</p>
-      {{> appel}}
-    </div>
-    <div class="hero-visuel" aria-hidden="true">
-      <svg viewBox="0 0 480 408" preserveAspectRatio="xMidYMid slice">
-        <rect x="0" y="0" width="480" height="408" fill="#1B4A4A"/>
-        <rect x="300" y="40" width="140" height="200" fill="#9FB8B0"/>
-        <rect x="300" y="256" width="140" height="64" fill="#A24A2D"/>
-        <rect x="40" y="40" width="96" height="96" fill="none" stroke="#9FB8B0" stroke-width="2"/>
-        <rect x="152" y="40" width="132" height="96" fill="none" stroke="#9FB8B0" stroke-width="2"/>
-        <rect x="40" y="152" width="244" height="168" fill="none" stroke="#9FB8B0" stroke-width="2"/>
-        <path d="M 40 360 C 120 360 110 250 180 236 C 250 222 250 120 330 110 C 380 104 400 80 440 72" fill="none" stroke="#EC7433" stroke-width="8" stroke-linecap="round"/>
-        <circle cx="40" cy="360" r="12" fill="#EC7433"/><circle cx="40" cy="360" r="5" fill="#1B4A4A"/>
-        <circle cx="180" cy="236" r="9" fill="#F4F1EB"/><circle cx="330" cy="110" r="9" fill="#F4F1EB"/>
-        <circle cx="440" cy="72" r="12" fill="#EC7433"/><circle cx="440" cy="72" r="5" fill="#F4F1EB"/>
-      </svg>
+<header class="hero">
+{{> carte}}
+  <div class="w">
+    {{> nav_a}}
+    <div class="texte">
+      <div class="depart"><i></i>Topo, stratégies vélo</div>
+      <h1>Passer de l'intention à l'action.</h1>
+      <p class="chapo">Les bienfaits individuels et collectifs du vélo sont reconnus. Mais de l'intention au plan d'action déployé, il y a un chemin à trouver. Topo aide les organisations à savoir quoi faire, pour qui, dans quel ordre et à quelles conditions.</p>
+      <a class="btn" href="/contact/" data-umami-event="cta-accueil-haut">Laissez un message pour en parler →</a>
     </div>
   </div>
-</section>
+</header>
 
-<section class="section" data-theme="ubac">
-  <div class="conteneur">
-    <div class="entete-section">
-      <p class="surtitre"><span class="repere"></span>Pour qui</p>
-      <h2 class="h2">Trois façons de faire avancer le vélo.</h2>
-    </div>
-    <div class="trois-col">
-      <div class="encart">
-        <p class="surtitre" style="color:var(--ubac)"><span class="repere"></span>Employeurs</p>
-        <h3 class="h3" style="color:var(--ubac)">Vélo en entreprise, par où commencer&nbsp;?</h3>
-        <p>Un diagnostic mobilité vélo de votre site, puis un plan d'action chiffré et porté par vos équipes.</p>
-        <p><a href="/employeurs/">Découvrir l'offre employeurs</a></p>
-      </div>
-      <div class="encart">
-        <p class="surtitre" style="color:var(--ubac)"><span class="repere"></span>Collectivités</p>
-        <h3 class="h3" style="color:var(--ubac)">Un objectif de part modale, et maintenant&nbsp;?</h3>
-        <p>Quels trajets viser, quels publics, quelles actions, dans quel ordre et pour quel budget. Avec le regard d'un ancien élu.</p>
-        <p><a href="/contact/">En parler</a></p>
-      </div>
-      <div class="encart">
-        <p class="surtitre" style="color:var(--ubac)"><span class="repere"></span>Associations et réseaux</p>
-        <h3 class="h3" style="color:var(--ubac)">Des preuves solides pour votre plaidoyer.</h3>
-        <p>Des études rigoureuses, de la donnée à des recommandations que vos membres et vos élus peuvent porter.</p>
-        <p><a href="/contact/">En parler</a></p>
-      </div>
-    </div>
-  </div>
-</section>
+<main class="parcours" id="contenu">
+  <section class="etape" id="sens"><div class="w">
+    <p class="km">Le sens</p>
+    <h2>« Tous les trajets ne peuvent pas se faire à vélo ». Et alors&nbsp;?</h2>
+    <p>Dans une discussion entre proches, dans une réunion publique, entre décideurs, dès qu'on parle de vélo, les mêmes remarques reviennent : « tout le monde ne peut pas faire de vélo », « tous les trajets ne peuvent pas se faire à vélo ». Et alors&nbsp;?</p>
+    <p>Ces remarques ferment la discussion, paralysent l'action. Le vrai point est ailleurs : cerner le potentiel du vélo, puis l'activer. Si tous les trajets pertinents, à commencer par ceux de moins de 5&nbsp;km, se faisaient à vélo, le changement serait déjà considérable. Si toutes les personnes qui sont prêtes à essayer le vélo étaient accompagnées, beaucoup en feraient une habitude.</p>
+    <p>Se mettre au vélo dépend de trois choses : des conditions d'accès (un vélo adapté, un itinéraire sûr, un endroit où le garer), des compétences (rouler en ville, organiser son trajet), la façon dont on envisage ses déplacements entre habitudes et envies. Avec le bon vélo pour chacune et chacun, et un accompagnement pour apprendre et gagner en autonomie, ces trois leviers s'ouvrent à bien plus de monde qu'on ne le pense.</p>
+    <p>C'est le sens de Topo : aider les organisations qui veulent développer le vélo à cerner ce potentiel, à cibler les bons trajets, et à donner aux personnes le pouvoir de mieux se déplacer, quel que soit leur milieu.</p>
+    <blockquote class="citation">« Je rêve d'un monde où chacune et chacun peut se mettre au vélo et y rester, quel que soit son milieu. »<cite>Jean-Baptiste Gernet, fondateur de Topo</cite></blockquote>
+  </div></section>
 
-<section class="section">
-  <div class="conteneur">
-    <div class="entete-section">
-      <p class="surtitre"><span class="repere"></span>La méthode</p>
-      <h2 class="h2">Écouter, mesurer, comprendre, planifier.</h2>
-      <p class="chapo">Écouter les personnes concernées, mesurer leurs déplacements réels, comprendre ce qui freine et ce qui peut changer, planifier des actions chiffrées, portées par quelqu'un.</p>
+  <section class="etape sombre" id="pour-qui" style="background:#174040"><div class="w">
+    <p class="km">Pour qui</p>
+    <h2>Trois façons de faire avancer le vélo.</h2>
+    <div class="cibles">
+      <a href="/employeurs/" data-umami-event="accueil-employeurs"><h3>Employeurs</h3><p>Vélo en entreprise, par où commencer&nbsp;? Du diagnostic vélo de votre site au plan d'action priorisé.</p><span class="suite">Découvrir l'offre employeurs →</span></a>
+      <a href="/contact/" data-umami-event="accueil-collectivites"><h3>Collectivités</h3><p>Un objectif de part modale, et maintenant&nbsp;? Quels trajets viser, pour quels publics, avec quelles actions et quel budget. Avec le regard d'un ancien élu.</p><span class="suite">En parler →</span></a>
+      <a href="/contact/" data-umami-event="accueil-non-lucratif"><h3>Secteur non lucratif</h3><p>Des preuves solides pour votre plaidoyer. Des études rigoureuses, de la donnée et la diffusion de connaissances jusqu'aux recommandations.</p><span class="suite">En parler →</span></a>
     </div>
-    <div class="chaine" role="img" aria-label="Les quatre maillons : écouter, mesurer, comprendre, planifier">{{> chaine}}</div>
-  </div>
-</section>
+  </div></section>
 
-<section class="section" data-theme="ubac" id="qui">
-  <div class="conteneur profil">
-    <div>
-      <p class="surtitre"><span class="repere"></span>Qui suis-je</p>
-      <h2 class="h2">Jean-Baptiste Gernet. J'ai connu les deux côtés de la décision.</h2>
-    </div>
-    <ul class="parcours">
-      <li><b>Élu local à Strasbourg</b><span>J'ai piloté le développement du vélo et la conquête de nouveaux publics.</span></li>
-      <li><b>Cinq ans à la Fédération des usagers de la bicyclette</b><span>Formateur, chef de projet du programme d'accompagnement des employeurs, puis responsable de l'expertise.</span></li>
-      <li><b>Cohérent avec ce que je défends</b><span>Je me déplace à vélo et en train, jamais en avion, et je choisis mes clients.</span></li>
+  <section class="etape" id="methode"><div class="w">
+    <p class="km">La méthode</p>
+    <h2>Écouter, mesurer, comprendre, planifier.</h2>
+    <p>Écouter les personnes concernées, mesurer la réalité des déplacements, comprendre ce qui freine et ce qui peut changer, puis planifier des actions chiffrées. Selon votre besoin, les quatre étapes s'enchaînent ou sont activées séparément.</p>
+    <ul class="verbes">
+      <li><b>Écouter</b>Les personnes concernées.</li>
+      <li><b>Mesurer</b>La réalité des déplacements.</li>
+      <li><b>Comprendre</b>Ce qui freine et ce qui peut changer.</li>
+      <li><b>Planifier</b>Des actions chiffrées.</li>
     </ul>
-  </div>
-</section>
+  </div></section>
 
-<section class="section">
-  <div class="conteneur">
-    <p class="surtitre"><span class="repere"></span>Premier pas</p>
-    <h2 class="h2">Parlons de votre projet en 30 minutes.</h2>
-    {{> appel}}
-  </div>
-</section>
+  <section class="etape sombre" id="fondateur"><div class="w">
+    <p class="km">Le fondateur</p>
+    <h2>Jean-Baptiste Gernet, fondateur de Topo.</h2>
+    <div class="qui">
+      <p style="font-size:19px;margin-top:0">Il a plus de 10 ans d'expérience dans le monde du vélo. Côté décision comme côté usagers, il connaît les deux faces du sujet.</p>
+      <ul>
+        <li><b>Élu local à Strasbourg</b>Il y a porté le développement du vélo et la conquête de nouveaux publics.</li>
+        <li><b>Cinq ans à la Fédération des Usagères et usagers de la Bicyclette</b>Formateur, chef de projet d'Objectif Employeur Pro-Vélo (plus de 4&nbsp;200 sites inscrits et plus de 1&nbsp;000 employeurs labellisés), puis responsable de l'expertise.</li>
+        <li style="color:var(--lichen)">Selon les missions, Topo s'associe à des partenaires spécialisés.</li>
+      </ul>
+    </div>
+  </div></section>
 
+  <section class="etape arrivee" id="contact">
+    <svg viewBox="0 0 520 300" aria-hidden="true"><g fill="none" stroke="#9FB8B0" stroke-width="1.4"><path d="M120 300c40-80 140-120 240-110s140-60 160-110"/><path d="M200 300c30-60 110-90 190-80s110-40 130-90"/><path d="M290 300c20-40 80-60 140-50s70-30 90-60"/></g></svg>
+    <div class="w">
+      <p class="km">Premier pas</p>
+      <h2>30 minutes pour parler de votre projet avec Jean-Baptiste Gernet.</h2>
+      {{> appel_a}}
+    </div>
+  </section>
 </main>
-{{> pied}}
+{{> pied_a}}
 </body>
 </html>
