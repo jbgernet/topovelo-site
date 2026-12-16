@@ -13,7 +13,7 @@ a{color:inherit}
 .hero{background:var(--ubac);color:var(--papier);position:relative;overflow:hidden}
 .hero svg.carte{position:absolute;inset:0;width:100%;height:100%}
 nav{position:relative;display:flex;justify-content:space-between;align-items:center;padding-block:22px;gap:16px}
-nav img{height:44px}
+nav img{height:clamp(52px,5vw,68px);width:auto}
 nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font-size:16px;align-items:center}
 nav ul a{text-decoration:none}
 nav .btn{padding:10px 16px;min-height:44px;font-size:16px}
@@ -33,7 +33,7 @@ nav .btn{padding:10px 16px;min-height:44px;font-size:16px}
 .etape > .w::before{content:"";position:absolute;z-index:2;left:calc(max(5vw,16px) + 4px);top:clamp(52px,7.4vw,102px);width:28px;height:28px;border-radius:50%;background:var(--papier);border:6px solid var(--trace)}
 @media(min-width:1340px){.etape > .w::before{left:calc((100vw - 1240px)/2 + max(5vw,16px) + 4px)}}
 .etape h2{font-size:clamp(30px,3.6vw,46px);color:var(--ubac);max-width:22ch}
-.km{font:500 15px "Fira Sans Condensed",sans-serif;color:var(--argile);margin-bottom:10px}
+.km{font:700 clamp(20px,1.8vw,24px)/1.2 Signika,sans-serif;color:var(--argile);margin:0 0 12px}
 .etape p{max-width:62ch}
 .sombre{background:var(--ubac);color:var(--papier)}
 .sombre h2{color:var(--papier)}.sombre .km{color:var(--lichen)}
@@ -73,7 +73,7 @@ nav .btn{padding:10px 16px;min-height:44px;font-size:16px}
 
 .arrivee{position:relative;overflow:hidden}
 .arrivee svg{position:absolute;right:0;bottom:0;width:min(520px,70vw);opacity:.9}
-.arrivee .w{position:relative}
+.arrivee .w > *{position:relative}
 footer{background:var(--ubac);color:var(--papier);padding-block:36px;font-size:15px}
 footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
 footer img{height:40px}
@@ -101,3 +101,6 @@ nav a.logo{display:flex}
 footer a{color:inherit}
 footer .badge-stats img{display:block}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+.etape .btn{margin-top:26px}
+nav .btn{white-space:nowrap}
+@media(max-width:560px){nav ul{display:none}nav img{height:56px}}
