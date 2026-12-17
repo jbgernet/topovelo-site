@@ -1,19 +1,24 @@
 <!doctype html>
 <html lang="fr">
 <head>
-{{> head}}
+{{> head_a}}
 <title>Mentions légales | Topo, stratégies vélo</title>
 <meta name="robots" content="noindex">
 </head>
 <body>
-{{> entete}}
-<main id="contenu">
-<section class="section section--serre page-texte">
-  <div class="conteneur corps">
-    <h1>Mentions légales</h1>
+<header class="hero sous">
+  <div class="w">
+    {{> nav_sous}}
+    <div class="texte">
+      <p class="ariane"><a href="/">Accueil</a><span>›</span>Mentions légales</p>
+      <h1>Mentions légales</h1>
+    </div>
+  </div>
+</header>
+<main id="contenu" class="legal"><div class="w">
     <h2>Éditeur du site</h2>
-    <p>Jean-Baptiste Gernet. Contact : <a href="/contact/">formulaire de contact</a>.</p>
-    <p><!-- A_COMPLETER : statut et mentions de la structure de facturation (Smart ou autre), une fois l'adhésion faite. --></p>
+    <p>Jean-Baptiste Gernet. Contact : <a href="/contact/#message">formulaire de contact</a>.</p>
+    <!-- A_COMPLETER : statut et mentions de la structure de facturation (Smart ou autre), une fois l'adhésion faite. -->
     <h2>Hébergement</h2>
     <p>statichost.eu, c/o Knackeriet, Sankt Paulsgatan 25, Stockholm, Suède. Serveurs et réseau de diffusion opérés par des fournisseurs européens.</p>
     <h2>Mesure d'audience</h2>
@@ -22,9 +27,7 @@
     <p>Les informations envoyées par le formulaire de contact ou lors d'une réservation servent uniquement à vous répondre. Le formulaire est opéré par Tally (Belgique, données hébergées dans l’Union européenne) et la prise de rendez-vous par meetergo (Allemagne, serveurs en Allemagne). Vous pouvez demander leur suppression à tout moment via le formulaire de contact.</p>
     <h2>Propriété intellectuelle</h2>
     <p>Les textes, le logo et les visuels de ce site appartiennent à Jean-Baptiste Gernet, sauf mention contraire.</p>
-  </div>
-</section>
-</main>
-{{> pied}}
+</div></main>
+{{> pied_a}}
 </body>
 </html>

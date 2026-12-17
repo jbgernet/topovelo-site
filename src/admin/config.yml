@@ -58,7 +58,8 @@ collections:
       - name: texte
         label: Texte
         widget: text
-        hint: Une ligne vide crée un nouveau paragraphe. **mot** met en gras, [texte](adresse) crée un lien.
+        hint: Une ligne vide crée un nouveau paragraphe. **mot** met en gras, [texte](adresse)
+          crée un lien.
     - name: pour_qui
       label: Pour qui
       widget: object
@@ -101,7 +102,8 @@ collections:
       - name: texte
         label: Texte
         widget: text
-        hint: Une ligne vide crée un nouveau paragraphe. **mot** met en gras, [texte](adresse) crée un lien.
+        hint: Une ligne vide crée un nouveau paragraphe. **mot** met en gras, [texte](adresse)
+          crée un lien.
       - name: verbes
         label: Les quatre étapes
         widget: list
@@ -193,7 +195,8 @@ collections:
       - name: texte
         label: Texte
         widget: text
-        hint: Une ligne vide crée un nouveau paragraphe. **mot** met en gras, [texte](adresse) crée un lien.
+        hint: Une ligne vide crée un nouveau paragraphe. **mot** met en gras, [texte](adresse)
+          crée un lien.
     - name: approche
       label: L'approche
       widget: object
@@ -208,7 +211,8 @@ collections:
       - name: texte
         label: Texte
         widget: text
-        hint: Une ligne vide crée un nouveau paragraphe. **mot** met en gras, [texte](adresse) crée un lien.
+        hint: Une ligne vide crée un nouveau paragraphe. **mot** met en gras, [texte](adresse)
+          crée un lien.
       - name: verbes
         label: Les quatre étapes
         widget: list
@@ -233,7 +237,8 @@ collections:
       - name: texte
         label: Texte
         widget: text
-        hint: Une ligne vide crée un nouveau paragraphe. **mot** met en gras, [texte](adresse) crée un lien. Le graphique se modifie dans le code.
+        hint: Une ligne vide crée un nouveau paragraphe. **mot** met en gras, [texte](adresse)
+          crée un lien. Le graphique se modifie dans le code.
     - name: offre
       label: L'offre
       widget: object
@@ -248,7 +253,8 @@ collections:
       - name: texte
         label: Texte
         widget: text
-        hint: Une ligne vide crée un nouveau paragraphe. **mot** met en gras, [texte](adresse) crée un lien.
+        hint: Une ligne vide crée un nouveau paragraphe. **mot** met en gras, [texte](adresse)
+          crée un lien.
       - name: formats
         label: Formules
         widget: list
@@ -277,7 +283,8 @@ collections:
       - name: texte
         label: Texte
         widget: text
-        hint: Une ligne vide crée un nouveau paragraphe. **mot** met en gras, [texte](adresse) crée un lien.
+        hint: Une ligne vide crée un nouveau paragraphe. **mot** met en gras, [texte](adresse)
+          crée un lien.
       - name: phrase
         label: Phrase de droite
         widget: text
@@ -301,3 +308,81 @@ collections:
       - name: mention
         label: Mention sous le bouton
         widget: string
+  - name: contact
+    label: Page Contact
+    file: content/contact.json
+    format: json
+    fields:
+    - name: seo
+      label: Référencement (titre de l'onglet, description pour les moteurs de recherche)
+      widget: object
+      collapsed: true
+      fields:
+      - name: titre
+        label: Titre de l'onglet
+        widget: string
+      - name: description
+        label: Description
+        widget: text
+    - name: haut
+      label: Haut de page
+      widget: object
+      collapsed: true
+      fields:
+      - name: titre
+        label: Titre
+        widget: string
+      - name: chapo
+        label: Chapô
+        widget: text
+    - name: visio
+      label: Bloc « Échange en visio »
+      widget: object
+      collapsed: true
+      fields:
+      - name: label
+        label: Libellé (à côté du rond)
+        widget: string
+      - name: titre
+        label: Titre
+        widget: string
+      - name: texte
+        label: Texte
+        widget: text
+      - name: mention
+        label: Mention sous le texte
+        widget: string
+    - name: message
+      label: Bloc « Message »
+      widget: object
+      collapsed: true
+      fields:
+      - name: label
+        label: Libellé (à côté du rond)
+        widget: string
+      - name: titre
+        label: Titre
+        widget: string
+      - name: texte
+        label: Texte
+        widget: text
+      - name: donnees
+        label: Mention données personnelles
+        widget: text
+  - name: merci
+    label: Page Merci (après envoi du formulaire)
+    file: content/merci.json
+    format: json
+    fields:
+    - name: titre
+      label: Titre
+      widget: string
+    - name: texte
+      label: Texte
+      widget: text
+    - name: bouton
+      label: Texte du bouton
+      widget: string
+    - name: mention
+      label: Mention sous le bouton
+      widget: string

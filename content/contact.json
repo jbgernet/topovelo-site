@@ -1,0 +1,22 @@
+{
+  "seo": {
+    "titre": "Réservez votre échange en visio | Topo, stratégies vélo",
+    "description": "Un échange offert de 30 minutes en visio avec Jean-Baptiste Gernet pour parler de votre situation, ou un message pour en parler."
+  },
+  "haut": {
+    "titre": "Parlons de votre situation.",
+    "chapo": "Deux façons de prendre contact : réserver un échange en visio, ou laisser un message. Jean-Baptiste Gernet vous répond dans tous les cas."
+  },
+  "visio": {
+    "label": "Échange en visio",
+    "titre": "Réservez votre échange en visio.",
+    "texte": "30 minutes pour parler de votre situation avec Jean-Baptiste Gernet et repartir avec de premières pistes concrètes. La suite, si vous le souhaitez, sur devis.",
+    "mention": "Échange offert de 30 minutes, sans engagement."
+  },
+  "message": {
+    "label": "Message",
+    "titre": "Vous préférez écrire ?",
+    "texte": "Laissez un message : Jean-Baptiste Gernet vous répond sous deux jours ouvrés.",
+    "donnees": "Vos données servent uniquement à vous répondre. Elles ne sont ni revendues ni utilisées pour de la prospection. Formulaire opéré par Tally (Belgique), données hébergées en Europe."
+  }
+}

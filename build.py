@@ -62,6 +62,8 @@ for f in SRC.rglob("*"):
             txt = txt.replace(page.group(0), "")
             txt = contenu(txt, json.loads((ROOT / "content" / f"{page.group(1)}.json").read_text()))
         txt = re.sub(r"\{\{(\w+)\}\}", lambda m: cfg.get(m.group(1), m.group(0)), txt)
+        url = "/" + "".join(q + "/" for q in rel.parts[:-1])
+        txt = re.sub(r"<nav>.*?</nav>", lambda m: m.group(0).replace(f'href="{url}"', f'href="{url}" aria-current="page"', 1) if url != "/" else m.group(0), txt, count=1, flags=re.S)
         txt = typo(txt)
         if PREVIEW:
             up = "../" * (len(rel.parts) - 1)

@@ -1,22 +1,25 @@
+{{@ merci}}
 <!doctype html>
 <html lang="fr">
 <head>
-{{> head}}
+{{> head_a}}
 <title>Message envoyé | Topo, stratégies vélo</title>
 <meta name="robots" content="noindex">
 </head>
 <body>
-{{> entete}}
-<main id="contenu">
-<section class="section">
-  <div class="conteneur">
-    <p class="surtitre"><span class="repere"></span>Message envoyé</p>
-    <h1 class="h2">Merci, je vous réponds sous deux jours ouvrés.</h1>
-    <p class="chapo">Si c'est plus simple pour vous, vous pouvez aussi réserver directement un créneau.</p>
-    {{> appel}}
+<header class="hero sous">
+{{> carte_sous}}
+  <div class="w">
+    {{> nav_sous}}
+    <div class="texte" id="contenu">
+      <p class="ariane"><a href="/">Accueil</a><span>›</span><a href="/contact/">Contact</a><span>›</span>Message envoyé</p>
+      <h1>{{= titre}}</h1>
+      <p class="chapo">{{= texte}}</p>
+      <a class="btn" href="/contact/#visio" data-umami-event="cta-merci">{{= bouton}} →</a>
+      <p class="mention">{{= mention}}</p>
+    </div>
   </div>
-</section>
-</main>
-{{> pied}}
+</header>
+{{> pied_a}}
 </body>
 </html>
