@@ -44,10 +44,13 @@
     <p class="km">{{= methode.label}}</p>
     <h2>{{= methode.titre}}</h2>
     {{= methode.texte|md}}
+    <div class="methode-chaine">
+    {{> chaine_methode}}
     <ul class="verbes">
-      {{#each methode.verbes}}<li><b>{{.verbe}}</b>{{.texte}}</li>
+      {{#each methode.verbes}}<li><b>{{.verbe}}</b><span class="deux-lignes">{{.texte}}</span></li>
       {{/each}}
     </ul>
+    </div>
   </div></section>
 
   <section class="etape sombre" id="fondateur"><div class="w">

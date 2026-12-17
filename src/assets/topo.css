@@ -149,3 +149,26 @@ nav .btn{white-space:nowrap}
 .legal p{margin:0 0 12px}
 body{display:flex;flex-direction:column;min-height:100vh}
 body > footer{margin-top:auto}
+
+/* Méthode : chaîne à quatre maillons alignée sur les verbes (17/12) */
+.methode-chaine{position:relative;margin-top:44px}
+.methode-chaine svg{position:absolute;overflow:visible}
+.methode-chaine ul.verbes{margin:0;display:grid;gap:0}
+.methode-chaine .verbes li{border-top:0;padding-top:0}
+.methode-chaine .chaine-h{display:none}
+.methode-chaine .chaine-v{display:block}
+@media (min-width:900px){
+  .methode-chaine{padding-top:56px}
+  .methode-chaine .chaine-h{display:block;left:-19px;top:0;width:100%;height:32px} /* décalage : le bout gauche concave rend le maillon visible plus à droite que son axe */
+  .methode-chaine .chaine-v{display:none}
+  .methode-chaine ul.verbes{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .methode-chaine .verbes li{padding:0 0 0 calc(100% / 3 + 4px);margin-right:calc(-100% / 3 + 8px)}
+  .methode-chaine .verbes li:last-child{margin-right:0}
+  .methode-chaine .verbes li span{display:block;max-width:var(--ml,19ch);text-wrap:balance} /* sous-texte sur deux lignes, au plus près de la largeur du verbe */ /* texte calé sur le bord gauche du maillon orange, débordant sur le maillon gris suivant */
+}
+@media (max-width:899.98px){
+  .methode-chaine{padding-left:56px}
+  .methode-chaine .chaine-v{left:0;top:15px;width:28px;height:75%}
+  .methode-chaine ul.verbes{grid-template-columns:1fr;grid-auto-rows:1fr}
+  .methode-chaine .verbes li{padding-bottom:28px}
+}
