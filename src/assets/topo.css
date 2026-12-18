@@ -176,6 +176,9 @@ body > footer{margin-top:auto}
 @media(max-width:900px){
 .hero:not(.sous) .texte{padding-bottom:calc(clamp(64px,12vw,170px) + 200px)}
 .hero:not(.sous) svg.carte{display:block;top:auto;bottom:0;height:340px;opacity:1;-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 45%);mask-image:linear-gradient(to bottom,transparent 0,#000 45%)}
+/* Sous-pages avec carte (Employeurs, Contact, Merci) : même bandeau, un peu moins haut */
+.hero.sous:has(svg.carte) .texte{padding-bottom:calc(clamp(40px,6vw,80px) + 180px)}
+.hero.sous svg.carte{display:block;top:auto;bottom:0;height:300px;opacity:1;-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 45%);mask-image:linear-gradient(to bottom,transparent 0,#000 45%)}
 }
 /* Section « Premier pas » : extrait de la carte de Lyon (18/12), fondu vers le texte */
 .arrivee svg{opacity:1;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 45%),linear-gradient(to bottom,transparent 0,#000 35%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0,#000 45%),linear-gradient(to bottom,transparent 0,#000 35%);mask-composite:intersect}
