@@ -177,3 +177,6 @@ body > footer{margin-top:auto}
 .hero:not(.sous) .texte{padding-bottom:calc(clamp(64px,12vw,170px) + 200px)}
 .hero:not(.sous) svg.carte{display:block;top:auto;bottom:0;height:340px;opacity:1;-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 45%);mask-image:linear-gradient(to bottom,transparent 0,#000 45%)}
 }
+/* Section « Premier pas » : extrait de la carte de Lyon (18/12), fondu vers le texte */
+.arrivee svg{opacity:1;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 45%),linear-gradient(to bottom,transparent 0,#000 35%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0,#000 45%),linear-gradient(to bottom,transparent 0,#000 35%);mask-composite:intersect}
+@media(max-width:700px){.arrivee{padding-bottom:calc(var(--pad) + 150px)}.arrivee svg{width:100vw}}
