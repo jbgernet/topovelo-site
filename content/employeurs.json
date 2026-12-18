@@ -44,17 +44,17 @@
   },
   "offre": {
     "label": "L'offre",
-    "titre": "S'arrêter au diagnostic, ou aller jusqu'au plan d'action.",
+    "titre": "Commencer par un diagnostic seul ou aller jusqu'au plan d'action.",
     "texte": "Le diagnostic vous dit où vous en êtes et par où commencer. Le plan d'action transforme ces priorités en une feuille de route que votre équipe pourra porter plus facilement.",
     "formats": [
       {
         "nom": "Diagnostic mobilité vélo",
-        "texte": "Accessibilité de votre site, habitudes de déplacement, profils des cyclistes actuels et potentiels, restitution avec les priorités.",
+        "texte": "Accessibilité de votre site, habitudes de déplacement, profils des cyclistes actuels et potentiels, votre score basé sur un référentiel d'actions d'employeurs pour le vélo.",
         "prix": "À partir de 1 250 € HT"
       },
       {
         "nom": "Diagnostic et plan d'action",
-        "texte": "Le diagnostic, puis des actions chiffrées, chacune avec une personne pilote, un indicateur et une date.",
+        "texte": "Le diagnostic, les actions prioritaires selon votre situation et vos moyens, un plan avec un budget prévisionnel et des indicateurs de suivi.",
         "prix": "À partir de 3 500 € HT"
       }
     ]
