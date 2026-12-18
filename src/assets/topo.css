@@ -180,3 +180,19 @@ body > footer{margin-top:auto}
 /* Section « Premier pas » : extrait de la carte de Lyon (18/12), fondu vers le texte */
 .arrivee svg{opacity:1;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 45%),linear-gradient(to bottom,transparent 0,#000 35%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0,#000 45%),linear-gradient(to bottom,transparent 0,#000 35%);mask-composite:intersect}
 @media(max-width:700px){.arrivee{padding-bottom:calc(var(--pad) + 150px)}.arrivee svg{width:100vw}}
+
+/* Page Employeurs (18/12) : même chaîne que l'accueil. Sous-textes longs et inégaux :
+   sur mobile, chaque verbe porte son propre maillon (pseudo-élément), de son rond jusqu'au rond suivant */
+.methode-chaine.libre .verbes li span{max-width:none;text-wrap:pretty}
+@media (min-width:900px){.methode-chaine.libre .verbes li:not(:last-child){margin-right:calc(-100% / 3 + 32px)}} /* 32 px d'air entre deux textes longs */
+@media (max-width:899.98px){
+  .methode-chaine.libre .chaine-v{display:none}
+  .methode-chaine.libre ul.verbes{grid-auto-rows:auto}
+  .methode-chaine.libre .verbes li{position:relative}
+  .methode-chaine.libre .verbes li::before{content:"";position:absolute;left:-56px;top:1px;bottom:-29px;width:28px;border-radius:14px;background:var(--trace);
+    -webkit-mask:radial-gradient(circle 9.3px at 14px 14px,transparent 97%,#000 100%),radial-gradient(circle 9.3px at 14px calc(100% - 14px),transparent 97%,#000 100%);-webkit-mask-composite:source-in;
+    mask:radial-gradient(circle 9.3px at 14px 14px,transparent 97%,#000 100%),radial-gradient(circle 9.3px at 14px calc(100% - 14px),transparent 97%,#000 100%);mask-composite:intersect}
+  .methode-chaine.libre .verbes li:not(:first-child)::before{
+    -webkit-mask:radial-gradient(circle 19.9px at 14px 14px,transparent 97%,#000 100%),radial-gradient(circle 9.3px at 14px calc(100% - 14px),transparent 97%,#000 100%);-webkit-mask-composite:source-in;
+    mask:radial-gradient(circle 19.9px at 14px 14px,transparent 97%,#000 100%),radial-gradient(circle 9.3px at 14px calc(100% - 14px),transparent 97%,#000 100%);mask-composite:intersect}
+}

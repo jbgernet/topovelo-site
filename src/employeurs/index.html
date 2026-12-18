@@ -37,10 +37,13 @@
     <p class="km">{{= approche.label}}</p>
     <h2>{{= approche.titre}}</h2>
     {{= approche.texte|md}}
+    <div class="methode-chaine libre">
+    {{> chaine_methode}}
     <ul class="verbes">
-      {{#each approche.verbes}}<li><b>{{.verbe}}</b>{{.texte}}</li>
+      {{#each approche.verbes}}<li><b>{{.verbe}}</b><span>{{.texte}}</span></li>
       {{/each}}
     </ul>
+    </div>
   </div></section>
 
   <section class="etape lichen"><div class="w">
