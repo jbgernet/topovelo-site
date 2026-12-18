@@ -71,6 +71,7 @@
     <p class="km">{{= offre.label}}</p>
     <h2>{{= offre.titre}}</h2>
     {{= offre.texte|md}}
+{{> carte_offre}}
     <div class="formats">
       {{#each offre.formats}}<div><h3>{{.nom}}</h3><p>{{.texte}}</p><span class="prix">{{.prix}}</span></div>
       {{/each}}
