@@ -172,3 +172,8 @@ body > footer{margin-top:auto}
   .methode-chaine ul.verbes{grid-template-columns:1fr;grid-auto-rows:1fr}
   .methode-chaine .verbes li{padding-bottom:28px}
 }
+/* Carte de l'accueil sur mobile (18/12) : bandeau sous le bouton, le texte reste sur fond uni */
+@media(max-width:900px){
+.hero:not(.sous) .texte{padding-bottom:calc(clamp(64px,12vw,170px) + 200px)}
+.hero:not(.sous) svg.carte{display:block;top:auto;bottom:0;height:340px;opacity:1;-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 45%);mask-image:linear-gradient(to bottom,transparent 0,#000 45%)}
+}
