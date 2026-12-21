@@ -224,3 +224,96 @@ body > footer{margin-top:auto}
 /* Carte du cas d'usage, 21/12 : domiciles en ubac, cyclistes actuels en orange avec leur trajet */
 .carte-offre .legende .l-dom{background:var(--ubac)}
 .carte-offre .legende .l-cyc{width:22px;height:10px;background:radial-gradient(circle at 5px 5px,var(--trace) 4px,transparent 4.5px),linear-gradient(var(--trace),var(--trace)) 6px 4.25px/16px 1.5px no-repeat}
+
+/* Page Collectivités (22/12) */
+.hero.sous .texte-long{max-width:660px}
+.suite-chapo p{margin:0 0 14px;max-width:38em}
+.suite-chapo{margin:-14px 0 28px}
+.composantes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px 40px;margin-top:48px;max-width:1000px}
+.composantes > div{border-top:4px solid var(--ubac);padding-top:14px}
+.composantes small,.cas-cartes small,.cas-kpis span,.sommaire{font:500 15px "Fira Sans Condensed",sans-serif}
+.composantes small{color:var(--argile);text-transform:uppercase;letter-spacing:.06em}
+.composantes h3{font-size:24px;color:var(--ubac);margin:4px 0 8px}
+.composantes p{margin:0;font-size:16px}
+.cas-cartes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px;margin-top:36px;max-width:1000px}
+.cas-cartes a{display:flex;flex-direction:column;background:var(--papier);text-decoration:none;color:var(--ink);border-top:6px solid var(--trace)}
+.cas-cartes img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-bottom:1px solid #e4e0d6}
+.cas-cartes small{color:var(--argile);margin:18px 22px 0}
+.cas-cartes h3{font-size:24px;color:var(--ubac);margin:6px 22px 10px}
+.cas-cartes p{margin:0 22px 14px;flex:1}
+.cas-cartes p b{font:700 26px Signika,sans-serif;color:var(--ubac)}
+.cas-cartes .suite{margin:0 22px 22px;font:700 17px Signika,sans-serif;color:var(--ubac)}
+.cas-cartes a:hover .suite{color:var(--argile)}
+.cas-cartes a:hover h3{text-decoration:underline;text-decoration-color:var(--trace);text-decoration-thickness:3px;text-underline-offset:5px}
+.leviers p{min-height:0}
+.leviers{max-width:none;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.conclusion{margin-top:32px}
+
+/* Cas d'usage (sous-pages de Collectivités) */
+.cas-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin:30px 0 0;max-width:1000px}
+.cas-kpis div{border-top:4px solid var(--ubac);padding-top:10px}
+.cas-kpis b{display:block;font:700 clamp(30px,3.4vw,42px)/1.05 Signika,sans-serif;color:var(--ubac)}
+.cas-kpis div:nth-child(2) b{color:var(--argile)}
+.cas-kpis span{display:block;margin-top:6px;color:var(--ink);line-height:1.35}
+@media(max-width:860px){.cas-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hero.sous .texte.cas-texte{max-width:1000px}
+.hero.sous .cas-texte .chapo{max-width:40em}
+.sommaire{display:flex;flex-wrap:wrap;gap:6px 22px;margin:28px 0 0;padding:0;list-style:none}
+.sommaire a{color:var(--ubac)}
+.etape figure.graphe{margin:32px 0 0;max-width:1000px}
+.etape figure.graphe img{display:block;width:100%;height:auto;border:1px solid rgba(27,74,74,.18)}
+.etape figure.graphe figcaption{font:14px "Fira Sans Condensed",sans-serif;margin-top:8px;color:var(--ubac)}
+.etape .encart{border-left:4px solid var(--trace);padding:4px 0 4px 18px;margin:24px 0;font-size:16px}
+.etape table{border-collapse:collapse;width:100%;max-width:1000px;font-size:15px;margin:24px 0}
+.etape th,.etape td{text-align:left;padding:9px 12px 9px 0;border-bottom:1px solid rgba(27,74,74,.2);vertical-align:top}
+.etape th{font:700 16px Signika,sans-serif;color:var(--ubac);border-bottom:2px solid var(--ubac)}
+.etape table.chiffres td:not(:first-child),.etape table.chiffres th:not(:first-child){font-family:"Fira Sans Condensed",sans-serif;text-align:right}
+.etape table.actions td:first-child{font:700 16px Signika,sans-serif;color:var(--ubac);width:22%}
+.etape table.actions td:nth-child(2){width:28%;font-family:"Fira Sans Condensed",sans-serif}
+.etape table b{color:var(--argile)}
+@media(max-width:640px){
+  .etape table.empile thead{display:none}
+  .etape table.empile tr{display:block;padding:12px 0;border-bottom:1px solid rgba(27,74,74,.2)}
+  .etape table.empile td{display:block;border:0;padding:2px 0;width:auto!important;text-align:left!important}
+  .etape table.empile td[data-l]::before{content:attr(data-l) " : ";font:700 14px Signika,sans-serif;color:var(--ubac)}
+  .etape table.empile td:empty{display:none}
+}
+.deux-col{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,56px);align-items:start}
+@media(max-width:900px){.deux-col{grid-template-columns:1fr}}
+.deux-col h3{font-size:20px;color:var(--ubac);margin:0 0 12px}
+.deux-col h3 + .barres{margin-bottom:28px}
+.barres .barre{grid-template-columns:minmax(0,150px) minmax(0,1fr) 3.2em;margin-bottom:8px}
+.barres .barre em{font:500 15px "Fira Sans Condensed",sans-serif;font-style:normal;color:var(--argile);text-align:right}
+.barres .barre b{height:24px;padding:0}
+.barres .barre.v b{background:var(--trace)}
+.barres .barre > div{height:24px;background:transparent}
+@media(max-width:520px){.barres .barre{grid-template-columns:minmax(0,110px) minmax(0,1fr) 3em;gap:8px}}
+.etapes-methode{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:28px;margin-top:32px}
+.etapes-methode div{border-top:4px solid var(--ubac);padding-top:12px}
+.etapes-methode b{display:block;font:700 22px Signika,sans-serif;color:var(--ubac);margin-bottom:6px}
+.etapes-methode p{margin:0;font-size:16px}
+.etape.annexe{background:#fff}
+.annexe h3{font-size:22px;color:var(--ubac);margin:32px 0 10px}
+.annexe h2 + h3{margin-top:28px}
+.annexe .w > p,.annexe .w > ul{max-width:68ch;font-size:16px}
+.annexe li{margin-bottom:6px}
+.etape .w > p.note-bas{font:14px "Fira Sans Condensed",sans-serif;margin-top:28px}
+.autres-liens{margin-top:36px;font-size:16px}
+.autres-liens a{color:var(--ubac);font-weight:700}
+.sombre .etapes-methode div{border-top-color:var(--lichen)}
+.sombre .etapes-methode b{color:var(--papier)}
+.defile{overflow-x:auto;max-width:1000px}
+.defile table{margin:24px 0}
+@media(max-width:640px){.etape table.chiffres{font-size:13px}.etape table.chiffres th{font-size:14px}.etape table.chiffres th,.etape table.chiffres td{padding-right:8px}}
+.sombre table th{color:var(--papier);border-bottom-color:var(--lichen)}
+.sombre table td{border-bottom-color:rgba(244,241,235,.25)}
+.sombre table.empile td[data-l]::before{color:var(--lichen)}
+/* Graphiques larges sur mobile : défilement horizontal pour rester lisibles */
+.graphe .glisser{display:none}
+@media(max-width:640px){
+  .etape figure.graphe{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .etape figure.graphe img{width:960px;max-width:none}
+  .graphe .glisser{display:block;position:sticky;left:0;font:14px "Fira Sans Condensed",sans-serif;color:var(--argile);margin-top:6px}
+}
+nav ul a{white-space:nowrap}
+@media(max-width:1000px){nav ul{gap:18px}}

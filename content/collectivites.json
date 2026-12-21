@@ -1,0 +1,75 @@
+{
+  "seo": {
+    "titre": "Politique vélo des collectivités : de l'objectif aux actions | Topo, stratégies vélo",
+    "description": "Potentiel cyclable, scénarios chiffrés, écoute du territoire, stratégie et pilotage. Topo accompagne les collectivités de l'objectif de part modale au plan d'actions."
+  },
+  "haut": {
+    "titre": "Un objectif de part modale, et maintenant ?",
+    "chapo": "Votre collectivité veut développer le vélo. Les aménagements cyclables et la redistribution de l'espace public avec la priorité à la marche, au vélo et aux transports en commun sont indispensables, mais pas suffisants.",
+    "texte": "Vous avez besoin d'un écosystème vélo complet : des services du quotidien pour stationner, louer ou réparer, de l'apprentissage, des innovations, et un accompagnement qui donne envie à celles et ceux qui ne pédalent pas encore. Il s'agit aussi d'associer à votre stratégie cyclable d'autres politiques publiques, comme la santé, l'éducation, l'action sociale ou l'urbanisme, et d'engager chaque commune aux côtés de l'intercommunalité. Cela demande de la concertation, de la transversalité, des indicateurs de suivi.\n\nSurtout, atteindre une part modale vélo cible suppose de faire basculer des trajets vers le vélo : vous avez besoin de savoir quels trajets viser, pour quels publics, avec quelles actions d'accompagnement du changement.",
+    "bouton": "Laissez un message"
+  },
+  "situation": {
+    "label": "Votre situation",
+    "titre": "Un réseau cyclable ne suffit pas à faire une politique vélo.",
+    "texte": "Pistes, stationnement, jalonnement : les infrastructures sont indispensables, et elles concentrent l'essentiel des budgets. Pourtant, dans beaucoup de territoires, une grande partie des habitantes et des habitants ne fait jamais de vélo, y compris pour des trajets de moins de 5 km. Ce qui les retient tient autant aux conditions d'accès qu'aux compétences et aux façons de se déplacer que l'on s'imagine.\n\nUne politique vélo qui avance part donc des personnes et de leurs trajets, pas seulement des itinéraires cyclables. Elle décline un objectif général chiffré en cibles : les trajets et les habitudes qui pourront changer avec le bon service, le bon accompagnement."
+  },
+  "approche": {
+    "label": "L'approche",
+    "titre": "Partir des trajets et des personnes pour construire la politique vélo.",
+    "texte": "Chaque territoire a son histoire, son potentiel et ses priorités. Topo construit chaque mission avec vous, à partir de quatre verbes qui peuvent s'enchaîner ou être activés séparément.",
+    "verbes": [
+      {"verbe": "Mesurer", "texte": "Le potentiel du vélo et une trajectoire chiffrée."},
+      {"verbe": "Écouter", "texte": "Le territoire, y compris celles et ceux qui ne font pas de vélo."},
+      {"verbe": "Comprendre", "texte": "Ce qui freine et ce qui peut changer, au-delà des aménagements."},
+      {"verbe": "Planifier", "texte": "Une stratégie portée par toute la collectivité, pilotée dans la durée."}
+    ],
+    "composantes": [
+      {"verbe": "Mesurer", "nom": "Potentiel et objectifs", "texte": "Combien de trajets en voiture pourraient se faire à vélo, où, pour quels motifs et par qui ? À partir des enquêtes mobilité, des trajets domicile-travail et domicile-études du recensement, des comptages et de toutes les données dont votre collectivité dispose déjà, Topo traduit votre objectif de part modale en trajets à faire basculer, commune par commune ou quartier par quartier."},
+      {"verbe": "Mesurer", "nom": "Scénarios et trajectoire", "texte": "Chaque scénario repose sur des hypothèses de report explicites, que vous ajustez. Vous voyez ce qu'implique chaque niveau d'ambition : combien de nouvelles et nouveaux cyclistes, combien de personnes à accompagner."},
+      {"verbe": "Écouter", "nom": "Écoute du territoire", "texte": "Diagnostic en pédalant, ateliers avec les communes et les partenaires, séminaires d'élus : la concertation nourrit le plan et le fait partager. Le Baromètre des villes cyclables de la FUB renseigne précieusement l'avis des cyclistes. Topo va aussi chercher la parole de celles et ceux qui ne font pas de vélo, par des entretiens et des groupes de discussion, pour dégager des profils de mobilité concrets."},
+      {"verbe": "Comprendre", "nom": "Écosystème et services", "texte": "Associations, ateliers de réparation, vélo-écoles, filière économique du vélo, employeurs : beaucoup de leviers ne relèvent pas de la voirie. Topo dresse l'état des lieux de ces acteurs et de ces services, repère les manques et ce que la collectivité peut faire, seule ou avec eux."},
+      {"verbe": "Comprendre", "nom": "Publics éloignés du vélo", "texte": "Les femmes, les jeunes, les personnes âgées ou les habitants des quartiers populaires font souvent moins de vélo que les autres. Topo repère ces publics sur votre territoire et propose des actions qui leur sont destinées : apprentissage, remise en selle, accès à un vélo adapté, accompagnement dans la durée."},
+      {"verbe": "Planifier", "nom": "Stratégie et pilotage", "texte": "Qui porte quoi, avec quels moyens, et comment saurez-vous que cela fonctionne ? Topo vous aide à donner à votre politique vélo un cadre qui tient dans la durée : des objectifs partagés entre l'intercommunalité et les communes, un budget à la hauteur de l'ambition, des liens avec les autres politiques publiques, et un suivi qui permet de rendre compte et d'ajuster en cours de route."}
+    ]
+  },
+  "cas": {
+    "label": "Cas d'usage",
+    "titre": "Deux territoires, deux façons de mesurer le potentiel.",
+    "texte": "Avec une enquête mobilité récente ou avec les seules données du recensement, il est possible de traduire un objectif en trajets et en publics. Ces deux cas d'usage ont été réalisés à partir de données publiques, sans commande des collectivités concernées.",
+    "cartes": [
+      {"territoire": "Eurométropole de Strasbourg", "question": "Doubler la part du vélo : où sont les trajets à faire basculer ?", "chiffre": "262 000", "chiffre_texte": "trajets en voiture de 1 à 5 km par jour", "image": "/collectivites/strasbourg/vignette.png", "lien": "/collectivites/strasbourg/"},
+      {"territoire": "Communauté de communes rurale, près de 50 000 habitants", "question": "Dans un territoire rural, où sont les trajets à faire basculer ?", "chiffre": "3 800", "chiffre_texte": "actifs vont travailler en voiture à moins de 5 km, et 3 700 entre 5 et 10 km", "image": "/collectivites/communaute-de-communes/vignette.png", "lien": "/collectivites/communaute-de-communes/"}
+    ],
+    "lien_texte": "Voir le cas d'usage"
+  },
+  "politique": {
+    "label": "Une politique de toute la collectivité",
+    "titre": "Faire du vélo une politique de toute la collectivité.",
+    "texte": "Le vélo ne relève pas d'un seul service. Il touche à la santé, à l'école, à l'accès à l'emploi, à l'urbanisme, à la vie des centres-bourgs. Une politique vélo qui tient dans la durée s'appuie sur tous ces leviers, sur une répartition claire des rôles entre l'intercommunalité et les communes, et sur un budget à la hauteur de l'objectif affiché.",
+    "leviers": [
+      {"nom": "Relier les politiques entre elles", "texte": "Topo aide vos équipes à repérer ce que chaque politique peut apporter au vélo, et ce que le vélo lui apporte en retour : activité physique et santé, autonomie des jeunes, accès à l'emploi pour les personnes sans voiture, commerces de proximité. Il s'agit de construire les coopérations entre services, entre communes et intercommunalité, et avec les acteurs du territoire, pour que chacun sache ce qu'il porte et avec quels moyens."},
+      {"nom": "Accompagner les changements d'habitudes", "texte": "Informer ne suffit pas. Changer de façon de se déplacer se fait par étapes, et chaque personne n'en est pas au même point : certaines n'y ont jamais pensé, d'autres hésitent, d'autres ont commencé et peuvent encore renoncer. Topo vous aide à adapter les actions à ces étapes, en agissant à la fois sur les conditions d'accès, sur les compétences et sur les façons de se déplacer que l'on s'imagine : défis, ateliers, accompagnement personnalisé."},
+      {"nom": "Piloter et évaluer dès le départ", "texte": "Une politique vélo se juge à ses effets : des personnes qui se mettent en selle, des trajets qui changent, et pas seulement des kilomètres d'aménagements ou des événements organisés. Topo vous aide à fixer dès la conception les questions auxquelles l'évaluation devra répondre, les indicateurs qui les suivent et les moments où élus et services font le point. Ce pilotage permet de rendre compte, et de réorienter les moyens vers ce qui fonctionne, surtout quand les budgets se resserrent."}
+    ],
+    "conclusion": "Sur ces sujets, chaque mission se construit avec vous : son périmètre, son rythme et ses livrables dépendent de votre territoire et du point où en est votre politique."
+  },
+  "ensemble": {
+    "label": "Travailler ensemble",
+    "titre": "Une mission sur mesure, seul ou en équipe.",
+    "texte": "Topo intervient sur une ou plusieurs de ces composantes, selon votre besoin : pour préparer un plan vélo ou un schéma cyclable, pour faire le bilan d'un plan qui s'achève, ou pour éclairer une décision. Quand la mission demande aussi une expertise d'aménagement, Topo s'associe à des bureaux d'études partenaires."
+  },
+  "fondateur": {
+    "label": "Le fondateur",
+    "titre": "Jean-Baptiste Gernet a plus de 10 ans d'expérience dans le développement du vélo, côté décideurs et côté associations d'usagers.",
+    "texte": "Élu local à Strasbourg, métropole pionnière en matière de vélo, il y a porté le développement du vélo et la conquête de nouveaux publics, une vision concrétisée dans le [plan d'actions pour les mobilités actives](https://www.strasbourg.eu/premiere-agglomeration-cyclable-de-france) concerté avec les communes de la métropole. Il a ensuite travaillé cinq ans à la Fédération des Usagères et usagers de la Bicyclette, comme formateur à l'Académie des mobilités actives, responsable du programme Objectif Employeur Pro-Vélo, puis responsable de l'expertise.",
+    "phrase": "Topo ne décide pas à votre place. Il vous aide à passer de « nous voulons plus de vélo » à « nous savons quoi faire en premier »."
+  },
+  "premier_pas": {
+    "label": "Premier pas",
+    "titre": "30 minutes pour parler de votre territoire avec Jean-Baptiste Gernet.",
+    "texte": "Il écoute où en est votre politique vélo, puis partage de premières pistes : quelles questions se poser, par où commencer.",
+    "bouton": "Réservez votre échange en visio",
+    "mention": "Échange offert de 30 minutes, sans engagement."
+  }
+}

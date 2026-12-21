@@ -1,0 +1,102 @@
+{{@ collectivites}}
+<!doctype html>
+<html lang="fr">
+<head>
+{{> head_a}}
+<title>{{= seo.titre}}</title>
+<meta name="description" content="{{= seo.description}}">
+<link rel="canonical" href="{{SITE_URL}}/collectivites/">
+<meta property="og:title" content="{{= haut.titre}}">
+<meta property="og:description" content="{{= seo.description}}">
+<meta property="og:url" content="{{SITE_URL}}/collectivites/">
+<meta property="og:type" content="website">
+</head>
+<body>
+<header class="hero sous">
+{{> carte_sous}}
+  <div class="w">
+    {{> nav_sous}}
+    <div class="texte texte-long">
+      <p class="ariane"><a href="/">Accueil</a><span>›</span>Collectivités</p>
+      <h1>{{= haut.titre}}</h1>
+      <p class="chapo">{{= haut.chapo}}</p>
+      <div class="suite-chapo">{{= haut.texte|md}}</div>
+      <a class="btn" href="/contact/#message" data-umami-event="cta-collectivites-haut">{{= haut.bouton}} →</a>
+    </div>
+  </div>
+</header>
+
+<main class="parcours" id="contenu">
+  <section class="etape sombre" style="background:#174040"><div class="w">
+    <p class="km">{{= situation.label}}</p>
+    <h2>{{= situation.titre}}</h2>
+    {{= situation.texte|md}}
+  </div></section>
+
+  <section class="etape" id="approche"><div class="w">
+    <p class="km">{{= approche.label}}</p>
+    <h2>{{= approche.titre}}</h2>
+    {{= approche.texte|md}}
+    <div class="methode-chaine libre">
+    {{> chaine_methode}}
+    <ul class="verbes">
+      {{#each approche.verbes}}<li><b>{{.verbe}}</b><span>{{.texte}}</span></li>
+      {{/each}}
+    </ul>
+    </div>
+    <div class="composantes">
+      {{#each approche.composantes}}<div><small>{{.verbe}}</small><h3>{{.nom}}</h3><p>{{.texte}}</p></div>
+      {{/each}}
+    </div>
+  </div></section>
+
+  <section class="etape lichen" id="cas"><div class="w">
+    <p class="km">{{= cas.label}}</p>
+    <h2>{{= cas.titre}}</h2>
+    {{= cas.texte|md}}
+    <div class="cas-cartes">
+      {{#each cas.cartes}}<a href="{{.lien}}" data-umami-event="cas-collectivites"><img src="{{.image}}" alt="" loading="lazy" width="1200" height="750"><small>{{.territoire}}</small><h3>{{.question}}</h3><p><b>{{.chiffre}}</b> {{.chiffre_texte}}</p><span class="suite">{{= cas.lien_texte}} →</span></a>
+      {{/each}}
+    </div>
+  </div></section>
+
+  <section class="etape" id="politique"><div class="w">
+    <p class="km">{{= politique.label}}</p>
+    <h2>{{= politique.titre}}</h2>
+    {{= politique.texte|md}}
+    <div class="formats leviers">
+      {{#each politique.leviers}}<div><h3>{{.nom}}</h3><p>{{.texte}}</p></div>
+      {{/each}}
+    </div>
+    <p class="conclusion">{{= politique.conclusion}}</p>
+  </div></section>
+
+  <section class="etape" id="ensemble"><div class="w">
+    <p class="km">{{= ensemble.label}}</p>
+    <h2>{{= ensemble.titre}}</h2>
+    {{= ensemble.texte|md}}
+  </div></section>
+
+  <section class="etape sombre" id="fondateur"><div class="w">
+    <p class="km">{{= fondateur.label}}</p>
+    <h2>{{= fondateur.titre}}</h2>
+    <div class="qui">
+      <div>{{= fondateur.texte|md}}</div>
+      <p style="font-size:19px">{{= fondateur.phrase}}</p>
+    </div>
+  </div></section>
+
+  <section class="etape arrivee" id="contact">
+{{> carte_arrivee}}
+    <div class="w">
+      <p class="km">{{= premier_pas.label}}</p>
+      <h2>{{= premier_pas.titre}}</h2>
+      <p>{{= premier_pas.texte}}</p>
+      <a class="btn" href="/contact/" data-umami-event="cta-appel">{{= premier_pas.bouton}} →</a>
+      <p class="mention">{{= premier_pas.mention}}</p>
+    </div>
+  </section>
+</main>
+{{> pied_a}}
+</body>
+</html>
