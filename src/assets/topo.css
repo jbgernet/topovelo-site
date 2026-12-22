@@ -317,3 +317,12 @@ body > footer{margin-top:auto}
 }
 nav ul a{white-space:nowrap}
 @media(max-width:1000px){nav ul{gap:18px}}
+
+/* Menu sur téléphone (22/12) : les liens passent sous le logo au lieu d'être masqués */
+@media(max-width:700px){
+  nav{flex-wrap:wrap;row-gap:10px;padding-block:16px 12px}
+  nav ul,nav ul li:not(:last-child){display:flex}
+  nav ul{width:100%;gap:6px 20px;flex-wrap:wrap;font-size:16px}
+  nav ul li:last-child{display:none}
+  nav ul a{padding-block:6px}
+}
