@@ -506,6 +506,194 @@ collections:
       - name: mention
         label: Mention sous le bouton
         widget: string
+  - name: secteur-non-lucratif
+    label: Page Secteur non lucratif
+    file: content/secteur-non-lucratif.json
+    format: json
+    fields:
+    - *id001
+    - name: haut
+      label: Haut de page
+      widget: object
+      collapsed: true
+      fields:
+      - name: titre
+        label: Titre
+        widget: string
+      - name: chapo
+        label: Chapô
+        widget: text
+      - name: bouton
+        label: Texte du bouton
+        widget: string
+    - name: situation
+      label: Votre situation
+      widget: object
+      collapsed: true
+      fields:
+      - name: label
+        label: Intertitre
+        widget: string
+      - name: titre
+        label: Titre
+        widget: string
+      - name: texte
+        label: Texte
+        widget: text
+        hint: Une ligne vide crée un nouveau paragraphe. **mot** met en gras, [texte](adresse) crée un lien.
+    - name: approche
+      label: L'approche
+      widget: object
+      collapsed: true
+      fields:
+      - name: label
+        label: Intertitre
+        widget: string
+      - name: titre
+        label: Titre
+        widget: string
+      - name: texte
+        label: Texte
+        widget: text
+        hint: Une ligne vide crée un nouveau paragraphe. **mot** met en gras, [texte](adresse) crée un lien.
+      - name: verbes
+        label: Les quatre verbes
+        widget: list
+        fields:
+        - name: verbe
+          label: Verbe
+          widget: string
+        - name: texte
+          label: Texte
+          widget: text
+    - name: etudes
+      label: Les études
+      widget: object
+      collapsed: true
+      fields:
+      - name: label
+        label: Intertitre
+        widget: string
+      - name: titre
+        label: Titre
+        widget: string
+      - name: texte
+        label: Texte
+        widget: text
+        hint: Une ligne vide crée un nouveau paragraphe. **mot** met en gras, [texte](adresse) crée un lien.
+      - name: liste
+        label: Études
+        widget: list
+        fields:
+        - name: date
+          label: Date et longueur
+          widget: string
+        - name: nom
+          label: Titre
+          widget: string
+        - name: question
+          label: Question
+          widget: string
+        - name: texte
+          label: Texte
+          widget: text
+          hint: Une ligne vide crée un nouveau paragraphe. **mot** met en gras, [texte](adresse) crée un lien.
+        - name: methodes
+          label: Méthodes
+          widget: string
+        - name: credit
+          label: Crédit
+          widget: string
+        - name: image
+          label: Couverture
+          widget: string
+        - name: pdf
+          label: Adresse du PDF
+          widget: string
+        - name: lien_texte
+          label: Texte du bouton
+          widget: string
+    - name: donnees
+      label: Les données en 2026
+      widget: object
+      collapsed: true
+      fields:
+      - name: label
+        label: Intertitre
+        widget: string
+      - name: titre
+        label: Titre
+        widget: string
+      - name: texte
+        label: Texte
+        widget: text
+        hint: Une ligne vide crée un nouveau paragraphe. **mot** met en gras, [texte](adresse) crée un lien.
+      - name: alt
+        label: Description du graphique (accessibilité)
+        widget: text
+    - name: offre
+      label: Travailler ensemble
+      widget: object
+      collapsed: true
+      fields:
+      - name: label
+        label: Intertitre
+        widget: string
+      - name: titre
+        label: Titre
+        widget: string
+      - name: texte
+        label: Texte
+        widget: text
+        hint: Une ligne vide crée un nouveau paragraphe. **mot** met en gras, [texte](adresse) crée un lien.
+      - name: formats
+        label: Formats
+        widget: list
+        fields:
+        - name: nom
+          label: Nom
+          widget: string
+        - name: texte
+          label: Texte
+          widget: text
+    - name: fondateur
+      label: Le fondateur
+      widget: object
+      collapsed: true
+      fields:
+      - name: label
+        label: Intertitre
+        widget: string
+      - name: titre
+        label: Titre
+        widget: string
+      - name: texte
+        label: Texte
+        widget: text
+        hint: Une ligne vide crée un nouveau paragraphe. **mot** met en gras, [texte](adresse) crée un lien.
+      - name: phrase
+        label: Phrase
+        widget: text
+    - name: premier_pas
+      label: Premier pas
+      widget: object
+      collapsed: true
+      fields:
+      - name: label
+        label: Intertitre
+        widget: string
+      - name: titre
+        label: Titre
+        widget: string
+      - name: texte
+        label: Texte
+        widget: text
+      - name: bouton
+        label: Texte du bouton
+        widget: string
+      - name: mention
+        label: Mention sous le bouton
+        widget: string
   - name: contact
     label: Page Contact
     file: content/contact.json
