@@ -1,0 +1,108 @@
+{{@ secteur-non-lucratif}}
+<!doctype html>
+<html lang="fr">
+<head>
+{{> head_a}}
+<title>{{= seo.titre}}</title>
+<meta name="description" content="{{= seo.description}}">
+<link rel="canonical" href="{{SITE_URL}}/secteur-non-lucratif/">
+<meta property="og:title" content="{{= haut.titre}}">
+<meta property="og:description" content="{{= seo.description}}">
+<meta property="og:url" content="{{SITE_URL}}/secteur-non-lucratif/">
+<meta property="og:type" content="website">
+</head>
+<body>
+<header class="hero sous">
+{{> carte_sous}}
+  <div class="w">
+    {{> nav_sous}}
+    <div class="texte texte-long">
+      <p class="ariane"><a href="/">Accueil</a><span>›</span>Secteur non lucratif</p>
+      <h1>{{= haut.titre}}</h1>
+      <p class="chapo">{{= haut.chapo}}</p>
+      <a class="btn" href="/contact/#message" data-umami-event="cta-non-lucratif-haut">{{= haut.bouton}} →</a>
+    </div>
+  </div>
+</header>
+
+<main class="parcours" id="contenu">
+  <section class="etape sombre" style="background:#174040"><div class="w">
+    <p class="km">{{= situation.label}}</p>
+    <h2>{{= situation.titre}}</h2>
+    {{= situation.texte|md}}
+  </div></section>
+
+  <section class="etape" id="approche"><div class="w">
+    <p class="km">{{= approche.label}}</p>
+    <h2>{{= approche.titre}}</h2>
+    {{= approche.texte|md}}
+    <div class="methode-chaine libre">
+    {{> chaine_methode}}
+    <ul class="verbes">
+      {{#each approche.verbes}}<li><b>{{.verbe}}</b><span>{{.texte}}</span></li>
+      {{/each}}
+    </ul>
+    </div>
+  </div></section>
+
+  <section class="etape lichen" id="etudes"><div class="w">
+    <p class="km">{{= etudes.label}}</p>
+    <h2>{{= etudes.titre}}</h2>
+    {{= etudes.texte|md}}
+    <div class="etudes">
+      {{#each etudes.liste}}<article>
+        <a class="couverture" href="{{.pdf}}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="{{.image}}" alt="" loading="lazy" width="744" height="1053"></a>
+        <div>
+          <small>{{.date}}</small>
+          <h3>{{.nom}}</h3>
+          <p class="question">{{.question}}</p>
+          {{.texte|md}}
+          <p class="methodes"><b>Méthodes :</b> {{.methodes}}</p>
+          <a class="btn" href="{{.pdf}}" target="_blank" rel="noopener" data-umami-event="etude-pdf">{{.lien_texte}} →</a>
+          <p class="credit">{{.credit}}</p>
+        </div>
+      </article>
+      {{/each}}
+    </div>
+  </div></section>
+
+  <section class="etape" id="donnees"><div class="w">
+    <p class="km">{{= donnees.label}}</p>
+    <h2>{{= donnees.titre}}</h2>
+    {{= donnees.texte|md}}
+    <figure class="graphe"><img src="/secteur-non-lucratif/vol-plainte-france-2026.png" width="2000" height="1120" loading="lazy" alt="{{= donnees.alt}}"><figcaption class="glisser">Faites glisser pour voir tout le graphique →</figcaption></figure>
+  </div></section>
+
+  <section class="etape" id="ensemble"><div class="w">
+    <p class="km">{{= offre.label}}</p>
+    <h2>{{= offre.titre}}</h2>
+    {{= offre.texte|md}}
+    <div class="formats leviers">
+      {{#each offre.formats}}<div><h3>{{.nom}}</h3><p>{{.texte}}</p></div>
+      {{/each}}
+    </div>
+  </div></section>
+
+  <section class="etape sombre" id="fondateur"><div class="w">
+    <p class="km">{{= fondateur.label}}</p>
+    <h2>{{= fondateur.titre}}</h2>
+    <div class="qui">
+      <div>{{= fondateur.texte|md}}</div>
+      <p style="font-size:19px">{{= fondateur.phrase}}</p>
+    </div>
+  </div></section>
+
+  <section class="etape arrivee" id="contact">
+{{> carte_arrivee}}
+    <div class="w">
+      <p class="km">{{= premier_pas.label}}</p>
+      <h2>{{= premier_pas.titre}}</h2>
+      <p>{{= premier_pas.texte}}</p>
+      <a class="btn" href="/contact/" data-umami-event="cta-appel">{{= premier_pas.bouton}} →</a>
+      <p class="mention">{{= premier_pas.mention}}</p>
+    </div>
+  </section>
+</main>
+{{> pied_a}}
+</body>
+</html>

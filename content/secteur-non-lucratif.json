@@ -1,0 +1,85 @@
+{
+  "seo": {
+    "titre": "Études vélo pour les associations, fédérations et réseaux d'élus | Topo, stratégies vélo",
+    "description": "Enquêtes, entretiens, analyse de données : Topo produit des connaissances sur le vélo pour vos membres et votre plaidoyer. Deux études complètes à télécharger."
+  },
+  "haut": {
+    "titre": "Des connaissances solides, pour vos membres et votre plaidoyer.",
+    "chapo": "Votre association, votre fédération ou votre réseau d'élus a besoin de comprendre un sujet avant d'en parler. Topo produit des études qui donnent à vos membres des repères clairs pour agir, et à votre plaidoyer des faits vérifiables.",
+    "bouton": "Laissez un message"
+  },
+  "situation": {
+    "label": "Votre situation",
+    "titre": "Vos membres ont des questions. Votre plaidoyer a besoin de réponses étayées.",
+    "texte": "Vos membres connaissent le terrain, mais chacun n'en voit qu'une partie. Les chiffres qui circulent sont souvent anciens, mal sourcés ou impossibles à comparer. Et votre équipe a rarement le temps de mener l'enquête.\n\nTopo rassemble ce que l'on sait déjà, va chercher ce qui manque, et en tire des connaissances que vos membres peuvent s'approprier et que votre plaidoyer peut citer."
+  },
+  "approche": {
+    "label": "L'approche",
+    "titre": "Des chiffres pour mesurer, des voix pour comprendre.",
+    "texte": "Un questionnaire dit combien, un entretien dit pourquoi. Topo croise les méthodes quantitatives et qualitatives, et indique clairement ce que les données permettent d'affirmer et ce qu'elles ne permettent pas.",
+    "verbes": [
+      {"verbe": "Écouter", "texte": "Des entretiens et des groupes de discussion avec les personnes concernées."},
+      {"verbe": "Mesurer", "texte": "Des questionnaires diffusés par votre réseau, des relevés de terrain, des statistiques publiques."},
+      {"verbe": "Comprendre", "texte": "Une analyse croisée, nourrie par la recherche et les comparaisons internationales."},
+      {"verbe": "Planifier", "texte": "Des recommandations hiérarchisées, utiles à vos membres ou à votre plaidoyer."}
+    ]
+  },
+  "etudes": {
+    "label": "Les études",
+    "titre": "Deux études complètes, à lire et à partager.",
+    "texte": "Jean-Baptiste Gernet les a écrites, seul ou à plusieurs, pour l'Académie des experts en mobilités actives (ADMA), un programme porté par la Fédération des Usagères et usagers de la Bicyclette et Rozo, et financé par les certificats d'économies d'énergie.",
+    "liste": [
+      {
+        "date": "Mai 2023, 151 pages",
+        "nom": "Le vol de vélos en France",
+        "question": "Que se passe-t-il avant, pendant et après un vol ?",
+        "texte": "Un questionnaire auquel ont répondu 4 826 cyclistes, dont 2 843 victimes de vol, des groupes de discussion à Lyon et à Paris, l'observation de 1 044 vélos en stationnement et l'analyse des enquêtes nationales.\n\nParmi les victimes interrogées, 41 % se sont fait voler leur vélo dans un espace privé, et une sur trois a ensuite réduit ou arrêté sa pratique. La sécurité du stationnement se joue donc aussi à domicile, pas seulement dans la rue.",
+        "methodes": "Questionnaire, groupes de discussion, relevés de terrain, statistiques publiques",
+        "credit": "Rédaction : Clément Dusong, Jean-Baptiste Gernet, Nicolas Notin.",
+        "image": "/secteur-non-lucratif/etudes/fub-adma-vol-de-velos-2023.jpg",
+        "pdf": "/secteur-non-lucratif/etudes/fub-adma-vol-de-velos-2023.pdf",
+        "lien_texte": "Lire l'étude (PDF, 12 Mo)"
+      },
+      {
+        "date": "Mars 2023, 34 pages",
+        "nom": "Les aides à l'achat de vélos à assistance électrique",
+        "question": "À quoi sert une aide à l'achat, et pour qui ?",
+        "texte": "Une revue de la recherche internationale, l'analyse de 237 aides locales et des entretiens avec des territoires qui les ont mises en place.\n\nL'étude montre comment les conditions d'une aide (revenus, prix du vélo, achat local) servent des objectifs différents, et pourquoi l'aide seule ne suffit pas à installer une pratique. L'aide nationale a pris fin en février 2025, mais ces questions restent entières pour les collectivités qui financent encore l'achat de vélos.",
+        "methodes": "Revue de littérature, recensement et analyse de données, entretiens",
+        "credit": "Rédaction : Jean-Baptiste Gernet.",
+        "image": "/secteur-non-lucratif/etudes/adma-aides-achat-vae-2023.jpg",
+        "pdf": "/secteur-non-lucratif/etudes/adma-aides-achat-vae-2023.pdf",
+        "lien_texte": "Lire l'étude (PDF, 5 Mo)"
+      }
+    ]
+  },
+  "donnees": {
+    "label": "Les données en 2026",
+    "titre": "Vol de vélos : que disent les chiffres aujourd'hui ?",
+    "texte": "L'étude de 2023 s'appuyait sur des enquêtes nationales menées entre 2006 et 2019. Topo a repris la question avec les données publiées depuis par le ministère de l'Intérieur.\n\nEn 2024, 847 000 personnes majeures vivaient dans un ménage touché par un vol ou une tentative de vol de vélo. Ce nombre ne se compare pas aux estimations de 2023, qui comptaient des vols et non des personnes : sans cette précision, on conclurait à tort à une explosion. La part des victimes de vol qui portent plainte, elle, reste chaque année inférieure à une sur quatre.",
+    "alt": "Courbes de la part des victimes ayant porté plainte en France. Vol : 20 % en 2021, 22 % en 2022, 19 % en 2023, 24 % en 2024. Tentative de vol : 9 %, 7 %, 6 % et 10 %."
+  },
+  "offre": {
+    "label": "Travailler ensemble",
+    "titre": "De la note de quelques pages à l'étude complète.",
+    "texte": "Le format dépend de votre question, de votre calendrier et de ce que vos membres peuvent apporter.",
+    "formats": [
+      {"nom": "Note de données", "texte": "Une question précise, les statistiques publiques disponibles, quelques graphiques que vous pouvez réutiliser dans vos supports."},
+      {"nom": "Enquête auprès de votre réseau", "texte": "Un questionnaire diffusé par vos canaux, complété par des entretiens ou des groupes de discussion."},
+      {"nom": "Étude complète", "texte": "L'ensemble de la démarche, jusqu'aux recommandations, avec une restitution pour vos membres ou une synthèse pour votre plaidoyer."}
+    ]
+  },
+  "fondateur": {
+    "label": "Le fondateur",
+    "titre": "Jean-Baptiste Gernet connaît le monde associatif du vélo de l'intérieur.",
+    "texte": "Il a travaillé cinq ans à la Fédération des Usagères et usagers de la Bicyclette, comme formateur à l'Académie des mobilités actives, responsable du programme Objectif Employeur Pro-Vélo, puis responsable de l'expertise. Auparavant, il a été élu local à Strasbourg, où il a porté le développement du vélo.",
+    "phrase": "Il sait ce qu'une fédération attend d'une étude, et ce qui la rend utile face à des décideurs."
+  },
+  "premier_pas": {
+    "label": "Premier pas",
+    "titre": "30 minutes pour parler de votre question avec Jean-Baptiste Gernet.",
+    "texte": "Il écoute ce que vous cherchez à savoir ou à démontrer, puis partage de premières pistes : les données qui existent déjà, celles qui manquent, le format qui convient.",
+    "bouton": "Réservez votre échange en visio",
+    "mention": "Échange offert de 30 minutes, sans engagement."
+  }
+}

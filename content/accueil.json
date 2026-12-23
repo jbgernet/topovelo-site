@@ -31,9 +31,9 @@
       },
       {
         "nom": "Secteur non lucratif",
-        "texte": "Des preuves solides pour votre plaidoyer. Des études rigoureuses, de la donnée et la diffusion de connaissances jusqu'aux recommandations.",
-        "lien_texte": "En parler",
-        "lien": "/contact/"
+        "texte": "Des connaissances solides, pour vos membres et votre plaidoyer. Des enquêtes, des entretiens et de la donnée, jusqu'aux recommandations.",
+        "lien_texte": "Découvrir les études",
+        "lien": "/secteur-non-lucratif/"
       }
     ]
   },
