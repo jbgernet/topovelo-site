@@ -347,3 +347,5 @@ nav ul a{white-space:nowrap}
 .etape .appel .btn{margin-top:0;font-size:19px;padding:16px 26px;white-space:nowrap}
 @media(max-width:760px){.appel{grid-template-columns:1fr}.etape .appel .btn{justify-content:center}}
 @media(min-width:1000px){#offre > .w > .appel{grid-column:1 / -1;grid-row:7}}
+
+#references h2{max-width:30ch;text-wrap:balance}
