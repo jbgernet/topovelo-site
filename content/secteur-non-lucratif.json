@@ -62,7 +62,7 @@
   "references": {
     "label": "Références",
     "titre": "Deux études produites au sein de l'Académie des mobilités actives (ADMA).",
-    "texte": "Jean-Baptiste Gernet a écrit ces études, seul ou à plusieurs, lorsqu'il travaillait à la Fédération des Usagères et usagers de la Bicyclette.",
+    "texte": "J'ai écrit ces études, seul ou à plusieurs, lorsque je travaillais à la Fédération des Usagères et usagers de la Bicyclette.",
     "liste": [
       {
         "date": "Mai 2023, 151 pages",
@@ -85,15 +85,14 @@
     ]
   },
   "fondateur": {
-    "label": "Le fondateur",
-    "titre": "Jean-Baptiste Gernet connaît le monde associatif du vélo de l'intérieur.",
-    "texte": "Il a travaillé cinq ans à la Fédération des Usagères et usagers de la Bicyclette, comme formateur à l'Académie des mobilités actives, responsable du programme Objectif Employeur Pro-Vélo, puis responsable de l'expertise. Auparavant, il a été élu local à Strasbourg, où il a porté le développement du vélo.",
-    "phrase": "Il sait ce qu'une fédération attend d'une étude, et ce qui la rend utile face à des décideurs."
+    "label": "À propos",
+    "titre": "J'ai travaillé cinq ans dans une fédération d'associations.",
+    "texte": "Je m'appelle Jean-Baptiste Gernet. À la Fédération des Usagères et usagers de la Bicyclette, j'ai été formateur à l'Académie des mobilités actives, responsable du programme Objectif Employeur Pro-Vélo, puis responsable de l'expertise. Auparavant, j'ai été élu local à Strasbourg, où j'ai porté le développement du vélo."
   },
   "premier_pas": {
     "label": "Premier pas",
     "titre": "Parlons de votre question.",
-    "texte": "Quelques lignes suffisent pour dire ce que vous cherchez à savoir ou à démontrer. Jean-Baptiste Gernet vous répond avec de premières pistes : les données qui existent déjà, celles qui manquent, le format qui convient.",
+    "texte": "Quelques lignes suffisent pour dire ce que vous cherchez à savoir ou à démontrer. Je vous réponds avec de premières pistes : les données qui existent déjà, celles qui manquent, le format qui convient.",
     "bouton": "Laissez un message",
     "mention": "Sans engagement."
   }
