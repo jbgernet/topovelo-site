@@ -1,5 +1,6 @@
-// Chaîne de vélo de la méthode : maillons en huit, tous de même taille, emboîtés et reliés par leurs rivets.
-// Un maillon orange par verbe, au premier plan, dessiné d'après la position réelle des textes.
+// Chaîne de vélo de la méthode : maillons en huit, tous de même taille, reliés par leurs rivets.
+// Comme sur une vraie chaîne, un maillon externe (devant) alterne avec un maillon interne (derrière).
+// Un maillon externe orange par verbe, dessiné d'après la position réelle des textes.
 (function () {
   var UBAC = '#1B4A4A', LICHEN = '#9FB8B0', TRACE = '#EC7433', PAPIER = '#F4F1EB';
   function f(v) { return v.toFixed(1); }
@@ -18,10 +19,9 @@
   function chaine(axes, R, orange) {
     var fond = '', avant = '', rivets = '', bord = f(Math.max(2, R * .28)), n = axes.length - 1;
     function actif(i) { return orange.indexOf(i) >= 0; }
-    // De la fin vers le début : chaque maillon recouvre le suivant, les orange recouvrent leurs deux voisins
-    for (var i = n - 1; i >= 0; i--) {
-      if (actif(i)) avant += plaque(axes[i], axes[i + 1], R, TRACE, bord);
-      else fond += plaque(axes[i], axes[i + 1], R, UBAC, bord);
+    for (var i = 0; i < n; i++) {
+      if (i % 2) fond += plaque(axes[i], axes[i + 1], R, UBAC, bord);
+      else avant += plaque(axes[i], axes[i + 1], R, actif(i) ? TRACE : UBAC, bord);
     }
     axes.forEach(function (p, j) {
       rivets += '<circle cx="' + f(p[0]) + '" cy="' + f(p[1]) + '" r="' + f(R * .3) + '" fill="' + (actif(j) || actif(j - 1) ? UBAC : LICHEN) + '"/>';
@@ -38,12 +38,12 @@
       for (i = 0; i < 16; i++) axes.push([R + i * pas, 24]);
       orange = [0, 4, 8, 12];
     } else {
-      // Mobile : un maillon orange en face de chaque verbe, le pas s'ajuste à la hauteur des textes
-      var p = 39, y = [].map.call(zone.querySelectorAll('.verbes li'), function (li) { return li.offsetTop + 4; });
-      R = 10.5;
+      // Mobile : un maillon orange en face de chaque verbe, nombre pair de maillons entre deux verbes, le pas s'ajuste à la hauteur des textes
+      var p = 33, y = [].map.call(zone.querySelectorAll('.verbes li'), function (li) { return li.offsetTop + 4; });
+      R = 9.5;
       y.forEach(function (haut, k) {
         var dernier = k === y.length - 1, D = dernier ? 3 * p : y[k + 1] - haut;
-        var nb = dernier ? 4 : Math.max(2, Math.round(D / p));
+        var nb = dernier ? 4 : Math.max(2, 2 * Math.round(D / p / 2));
         orange.push(axes.length);
         for (j = 0; j < nb; j++) axes.push([14, haut + (dernier ? j * p : D * j / nb)]);
       });
