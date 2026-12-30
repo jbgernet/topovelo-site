@@ -18,55 +18,75 @@
     "titre": "Des chiffres pour mesurer, des voix pour comprendre.",
     "texte": "Un questionnaire dit combien, un entretien dit pourquoi. Topo croise les méthodes quantitatives et qualitatives, et indique clairement ce que les données permettent d'affirmer et ce qu'elles ne permettent pas.",
     "verbes": [
-      {"verbe": "Écouter", "texte": "Des entretiens et des groupes de discussion avec les personnes concernées."},
-      {"verbe": "Mesurer", "texte": "Des questionnaires diffusés par votre réseau, des relevés de terrain, des statistiques publiques."},
-      {"verbe": "Comprendre", "texte": "Une analyse croisée, nourrie par la recherche et les comparaisons internationales."},
-      {"verbe": "Planifier", "texte": "Des recommandations hiérarchisées, utiles à vos membres ou à votre plaidoyer."}
-    ]
-  },
-  "etudes": {
-    "label": "Les études",
-    "titre": "Deux études complètes, à lire et à partager.",
-    "texte": "Jean-Baptiste Gernet les a écrites, seul ou à plusieurs, pour l'Académie des mobilités actives (ADMA), un programme porté par la Fédération des Usagères et usagers de la Bicyclette et Rozo, et financé par les certificats d'économies d'énergie.",
-    "liste": [
       {
-        "date": "Mai 2023, 151 pages",
-        "nom": "Le vol de vélos en France",
-        "question": "Que se passe-t-il avant, pendant et après un vol ?",
-        "texte": "Un questionnaire auquel ont répondu 4 826 cyclistes, dont 2 843 victimes de vol, des groupes de discussion à Lyon et à Paris, l'observation de 1 044 vélos en stationnement et l'analyse des enquêtes nationales.\n\nParmi les victimes interrogées, 41 % se sont fait voler leur vélo dans un espace privé, et une sur trois a ensuite réduit ou arrêté sa pratique. La sécurité du stationnement se joue donc aussi à domicile, pas seulement dans la rue.",
-        "methodes": "questionnaire, groupes de discussion, relevés de terrain, statistiques publiques",
-        "credit": "Rédaction : Clément Dusong, Jean-Baptiste Gernet, Nicolas Notin, pour l'Académie des mobilités actives (ADMA).",
-        "image": "/secteur-non-lucratif/etudes/fub-adma-vol-de-velos-2023.jpg",
-        "pdf": "/secteur-non-lucratif/etudes/fub-adma-vol-de-velos-2023.pdf",
-        "lien_texte": "Lire l'étude (PDF, 12 Mo)"
+        "verbe": "Écouter",
+        "texte": "Des entretiens et des groupes de discussion avec les personnes concernées."
       },
       {
-        "date": "Mars 2023, 34 pages",
-        "nom": "Les aides à l'achat de vélos à assistance électrique",
-        "question": "À quoi sert une aide à l'achat, et pour qui ?",
-        "texte": "Une revue de la recherche internationale, un panorama de 237 aides locales recensées, et des entretiens avec des territoires qui les ont mises en place.\n\nL'étude montre comment les conditions d'une aide (revenus, prix du vélo, achat local) servent des objectifs différents, et pourquoi l'aide seule ne suffit pas à installer une pratique. L'aide nationale a pris fin en février 2025, mais ces questions restent entières pour les collectivités qui financent encore l'achat de vélos.",
-        "methodes": "revue de littérature, panorama des aides locales, entretiens",
-        "credit": "Rédaction : Jean-Baptiste Gernet, pour l'Académie des mobilités actives (ADMA).",
-        "image": "/secteur-non-lucratif/etudes/adma-aides-achat-vae-2023.jpg",
-        "pdf": "/secteur-non-lucratif/etudes/adma-aides-achat-vae-2023.pdf",
-        "lien_texte": "Lire l'étude (PDF, 5 Mo)"
+        "verbe": "Mesurer",
+        "texte": "Des questionnaires diffusés par votre réseau, des relevés de terrain, des statistiques publiques."
+      },
+      {
+        "verbe": "Comprendre",
+        "texte": "Une analyse croisée, nourrie par la recherche et les comparaisons internationales."
+      },
+      {
+        "verbe": "Planifier",
+        "texte": "Des recommandations hiérarchisées, utiles à vos membres ou à votre plaidoyer."
       }
     ]
-  },
-  "donnees": {
-    "label": "Les données en 2026",
-    "titre": "Vol de vélos : que disent les chiffres aujourd'hui ?",
-    "texte": "L'étude de 2023 s'appuyait sur des enquêtes nationales menées entre 2006 et 2019. Topo a repris la question avec les données publiées depuis par le ministère de l'Intérieur.\n\nEn 2024, 847 000 personnes majeures vivaient dans un ménage touché par un vol ou une tentative de vol de vélo. Ce nombre ne se compare pas aux estimations de 2023, qui comptaient des vols et non des personnes : sans cette précision, on conclurait à tort à une explosion. La part des victimes de vol qui portent plainte, elle, reste chaque année inférieure à une sur quatre.",
-    "alt": "Courbes de la part des victimes ayant porté plainte en France. Vol : 20 % en 2021, 22 % en 2022, 19 % en 2023, 24 % en 2024. Tentative de vol : 9 %, 7 %, 6 % et 10 %."
   },
   "offre": {
     "label": "Travailler ensemble",
     "titre": "De la note de situation à l'étude complète.",
     "texte": "Le format dépend de votre question, de votre calendrier et des personnes à interroger : vos membres, vos partenaires ou des acteurs extérieurs à votre organisation.",
     "formats": [
-      {"nom": "Note de situation", "texte": "Une question précise, éclairée par les statistiques publiques, vos propres données et la réglementation : une synthèse claire et opérationnelle, avec des visualisations de données percutantes et réutilisables."},
-      {"nom": "Enquête auprès de votre écosystème", "texte": "Un questionnaire adressé à vos membres, à vos partenaires et à vos interlocuteurs, complété par des entretiens ou des groupes de discussion."},
-      {"nom": "Étude complète", "texte": "L'ensemble de la démarche, jusqu'aux recommandations, avec une restitution pour vos membres ou une synthèse pour votre plaidoyer."}
+      {
+        "nom": "Note de situation",
+        "texte": "Une question précise, éclairée par les statistiques publiques, vos propres données et la réglementation : une synthèse claire et opérationnelle, avec des visualisations de données percutantes et réutilisables."
+      },
+      {
+        "nom": "Enquête auprès de votre écosystème",
+        "texte": "Un questionnaire adressé à vos membres, à vos partenaires et à vos interlocuteurs, complété par des entretiens ou des groupes de discussion."
+      },
+      {
+        "nom": "Étude complète",
+        "texte": "L'ensemble de la démarche, jusqu'aux recommandations, avec une restitution pour vos membres ou une synthèse pour votre plaidoyer."
+      }
+    ]
+  },
+  "references": {
+    "label": "Références",
+    "titre": "Des méthodes déjà éprouvées.",
+    "texte": "Deux études écrites par Jean-Baptiste Gernet, seul ou à plusieurs, à la Fédération des Usagères et usagers de la Bicyclette, et un exemple de visualisation de données réalisé par Topo.",
+    "liste": [
+      {
+        "date": "Mai 2023, 151 pages",
+        "nom": "Le vol de vélos en France",
+        "texte": "Un questionnaire auquel ont répondu 4 826 cyclistes, des groupes de discussion, des relevés de terrain et l'analyse des enquêtes nationales.",
+        "credit": "Rédaction : Clément Dusong, Jean-Baptiste Gernet, Nicolas Notin, pour l'Académie des mobilités actives (ADMA).",
+        "image": "/secteur-non-lucratif/etudes/fub-adma-vol-de-velos-2023.jpg",
+        "fichier": "/secteur-non-lucratif/etudes/fub-adma-vol-de-velos-2023.pdf",
+        "lien_texte": "Lire l'étude (PDF, 12 Mo)"
+      },
+      {
+        "date": "Mars 2023, 34 pages",
+        "nom": "Les aides à l'achat de vélos à assistance électrique",
+        "texte": "Une revue de la recherche internationale, un panorama de 237 aides locales recensées, et des entretiens avec des territoires qui les ont mises en place.",
+        "credit": "Rédaction : Jean-Baptiste Gernet, pour l'Académie des mobilités actives (ADMA).",
+        "image": "/secteur-non-lucratif/etudes/adma-aides-achat-vae-2023.jpg",
+        "fichier": "/secteur-non-lucratif/etudes/adma-aides-achat-vae-2023.pdf",
+        "lien_texte": "Lire l'étude (PDF, 5 Mo)"
+      },
+      {
+        "date": "Décembre 2026, graphique",
+        "nom": "Vol de vélos : qui porte plainte ?",
+        "texte": "Les données du ministère de l'Intérieur publiées depuis l'étude de 2023, réunies en un graphique lisible d'un coup d'œil.",
+        "credit": "Réalisation : Topo.",
+        "image": "/secteur-non-lucratif/vol-plainte-france-2026.png",
+        "fichier": "/secteur-non-lucratif/vol-plainte-france-2026.png",
+        "lien_texte": "Voir le graphique"
+      }
     ]
   },
   "fondateur": {

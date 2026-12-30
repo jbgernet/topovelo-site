@@ -327,15 +327,13 @@ nav ul a{white-space:nowrap}
   nav ul a{padding-block:6px}
 }
 
-/* Études à télécharger (page Secteur non lucratif) */
-.etudes{display:grid;gap:32px;margin-top:36px;max-width:1000px}
-.etudes article{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:clamp(22px,4vw,40px);align-items:start;background:var(--papier);border-top:6px solid var(--trace);padding:clamp(20px,3vw,32px)}
-.etudes .couverture img{display:block;width:100%;height:auto;border:1px solid rgba(27,74,74,.18)}
-.etudes small,.etudes .credit{font:500 15px "Fira Sans Condensed",sans-serif}
-.etudes small{color:var(--argile)}
-.etudes h3{font-size:26px;color:var(--ubac);margin:4px 0 6px}
-.etudes p{margin:0 0 14px}
-.etudes .question{font:700 19px/1.35 Signika,sans-serif}
-.etudes .btn{margin-top:6px}
-.etudes .credit{margin:16px 0 0;color:var(--ubac)}
-@media(max-width:640px){.etudes article{grid-template-columns:1fr}.etudes .couverture{max-width:180px}}
+/* Références (page Secteur non lucratif) */
+.refs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:24px;margin-top:32px;max-width:1000px}
+.refs article{display:grid;grid-template-columns:84px minmax(0,1fr);gap:16px;align-items:start;background:var(--papier);padding:18px}
+.refs img{display:block;width:100%;height:auto;border:1px solid rgba(27,74,74,.18)}
+.refs small,.refs .credit{font:500 14px/1.35 "Fira Sans Condensed",sans-serif}
+.refs small{color:var(--argile)}
+.refs h3{font-size:20px;line-height:1.2;color:var(--ubac);margin:4px 0 8px}
+.refs p{margin:0 0 10px;font-size:15px}
+.refs a{font:700 16px Signika,sans-serif;color:var(--ubac)}
+.refs .credit{margin:10px 0 0;color:var(--ubac)}

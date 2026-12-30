@@ -566,71 +566,6 @@ collections:
         - name: texte
           label: Texte
           widget: text
-    - name: etudes
-      label: Les études
-      widget: object
-      collapsed: true
-      fields:
-      - name: label
-        label: Intertitre
-        widget: string
-      - name: titre
-        label: Titre
-        widget: string
-      - name: texte
-        label: Texte
-        widget: text
-        hint: Une ligne vide crée un nouveau paragraphe. **mot** met en gras, [texte](adresse) crée un lien.
-      - name: liste
-        label: Études
-        widget: list
-        fields:
-        - name: date
-          label: Date et longueur
-          widget: string
-        - name: nom
-          label: Titre
-          widget: string
-        - name: question
-          label: Question
-          widget: string
-        - name: texte
-          label: Texte
-          widget: text
-          hint: Une ligne vide crée un nouveau paragraphe. **mot** met en gras, [texte](adresse) crée un lien.
-        - name: methodes
-          label: Méthodes
-          widget: string
-        - name: credit
-          label: Crédit
-          widget: string
-        - name: image
-          label: Couverture
-          widget: string
-        - name: pdf
-          label: Adresse du PDF
-          widget: string
-        - name: lien_texte
-          label: Texte du bouton
-          widget: string
-    - name: donnees
-      label: Les données en 2026
-      widget: object
-      collapsed: true
-      fields:
-      - name: label
-        label: Intertitre
-        widget: string
-      - name: titre
-        label: Titre
-        widget: string
-      - name: texte
-        label: Texte
-        widget: text
-        hint: Une ligne vide crée un nouveau paragraphe. **mot** met en gras, [texte](adresse) crée un lien.
-      - name: alt
-        label: Description du graphique (accessibilité)
-        widget: text
     - name: offre
       label: Travailler ensemble
       widget: object
@@ -656,6 +591,46 @@ collections:
         - name: texte
           label: Texte
           widget: text
+    - name: references
+      label: Références
+      widget: object
+      collapsed: true
+      fields:
+      - name: label
+        label: Intertitre
+        widget: string
+      - name: titre
+        label: Titre
+        widget: string
+      - name: texte
+        label: Texte
+        widget: text
+        hint: Une ligne vide crée un nouveau paragraphe. **mot** met en gras, [texte](adresse) crée un lien.
+      - name: liste
+        label: Références
+        widget: list
+        fields:
+        - name: date
+          label: Date et longueur
+          widget: string
+        - name: nom
+          label: Titre
+          widget: string
+        - name: texte
+          label: Texte
+          widget: text
+        - name: credit
+          label: Crédit
+          widget: string
+        - name: image
+          label: Couverture
+          widget: string
+        - name: fichier
+          label: Adresse du fichier
+          widget: string
+        - name: lien_texte
+          label: Texte du lien
+          widget: string
     - name: fondateur
       label: Le fondateur
       widget: object

@@ -45,40 +45,31 @@
     </div>
   </div></section>
 
-  <section class="etape lichen" id="etudes"><div class="w">
-    <p class="km">{{= etudes.label}}</p>
-    <h2>{{= etudes.titre}}</h2>
-    {{= etudes.texte|md}}
-    <div class="etudes">
-      {{#each etudes.liste}}<article>
-        <a class="couverture" href="{{.pdf}}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="{{.image}}" alt="" loading="lazy" width="744" height="1053"></a>
-        <div>
-          <small>{{.date}}</small>
-          <h3>{{.nom}}</h3>
-          <p class="question">{{.question}}</p>
-          {{.texte|md}}
-          <p class="methodes"><b>Méthodes :</b> {{.methodes}}</p>
-          <a class="btn" href="{{.pdf}}" target="_blank" rel="noopener" data-umami-event="etude-pdf">{{.lien_texte}} →</a>
-          <p class="credit">{{.credit}}</p>
-        </div>
-      </article>
-      {{/each}}
-    </div>
-  </div></section>
-
-  <section class="etape" id="donnees"><div class="w">
-    <p class="km">{{= donnees.label}}</p>
-    <h2>{{= donnees.titre}}</h2>
-    {{= donnees.texte|md}}
-    <figure class="graphe"><img src="/secteur-non-lucratif/vol-plainte-france-2026.png" width="2000" height="1120" loading="lazy" alt="{{= donnees.alt}}"><figcaption class="glisser">Faites glisser pour voir tout le graphique →</figcaption></figure>
-  </div></section>
-
   <section class="etape" id="ensemble"><div class="w">
     <p class="km">{{= offre.label}}</p>
     <h2>{{= offre.titre}}</h2>
     {{= offre.texte|md}}
     <div class="formats leviers">
       {{#each offre.formats}}<div><h3>{{.nom}}</h3><p>{{.texte}}</p></div>
+      {{/each}}
+    </div>
+  </div></section>
+
+  <section class="etape lichen" id="references"><div class="w">
+    <p class="km">{{= references.label}}</p>
+    <h2>{{= references.titre}}</h2>
+    {{= references.texte|md}}
+    <div class="refs">
+      {{#each references.liste}}<article>
+        <img src="{{.image}}" alt="" loading="lazy">
+        <div>
+          <small>{{.date}}</small>
+          <h3>{{.nom}}</h3>
+          <p>{{.texte}}</p>
+          <a href="{{.fichier}}" target="_blank" rel="noopener" data-umami-event="reference">{{.lien_texte}} →</a>
+          <p class="credit">{{.credit}}</p>
+        </div>
+      </article>
       {{/each}}
     </div>
   </div></section>
