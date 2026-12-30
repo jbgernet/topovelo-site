@@ -64,15 +64,15 @@
     "bouton": "Laissez un message"
   },
   "fondateur": {
-    "label": "Le fondateur",
-    "titre": "Jean-Baptiste Gernet, fondateur de Topo, a connu les deux côtés de la décision.",
-    "texte": "Élu local à Strasbourg (2014-2020), métropole pionnière en matière de vélo, il y a piloté le développement du vélo et la conquête de nouveaux publics. Il a ensuite travaillé cinq ans à la Fédération des Usagères et usagers de la Bicyclette, comme formateur, chef de projet d'Objectif Employeur Pro-Vélo, puis responsable de l'expertise. Il connaît la décision de l'intérieur et la réalité de celles et ceux qui pédalent.",
-    "phrase": "Topo ne décide pas à votre place. Il vous aide à passer de « quels leviers sont les plus efficaces ? » à « je sais quoi faire en premier »."
+    "label": "À propos",
+    "titre": "Avant Topo, j'ai été responsable du programme Objectif Employeur Pro-Vélo.",
+    "texte": "Je m'appelle Jean-Baptiste Gernet. J'ai travaillé cinq ans à la Fédération des Usagères et usagers de la Bicyclette, comme formateur, responsable de ce programme, puis responsable de l'expertise. Auparavant, j'ai été élu local à Strasbourg (2014-2020), où j'ai piloté le développement du vélo.",
+    "phrase": "Je ne décide pas à votre place. Je vous aide à passer de « quels leviers sont les plus efficaces ? » à « je sais quoi faire en premier »."
   },
   "premier_pas": {
     "label": "Premier pas",
     "titre": "Parlons de votre situation.",
-    "texte": "Quelques lignes suffisent pour dire où vous en êtes. Jean-Baptiste Gernet vous répond avec de premières pistes concrètes pour savoir par où démarrer, et ce à quoi pourrait ressembler un diagnostic mobilité vélo pour votre site.",
+    "texte": "Quelques lignes suffisent pour dire où vous en êtes. Je vous réponds avec de premières pistes concrètes pour savoir par où démarrer, et ce à quoi pourrait ressembler un diagnostic mobilité vélo pour votre site.",
     "bouton": "Laissez un message",
     "mention": "Sans engagement."
   }

@@ -61,20 +61,20 @@
     ]
   },
   "fondateur": {
-    "label": "En savoir plus",
-    "titre": "Jean-Baptiste Gernet, fondateur de Topo.",
-    "intro": "Il a plus de 10 ans d'expérience dans le monde du vélo. Côté décision comme usagers, il connaît plusieurs faces des actions qui permettent de développer l'usage du vélo.",
+    "label": "À propos",
+    "titre": "J'ai travaillé pour le vélo comme élu, puis avec les associations.",
+    "intro": "Je m'appelle Jean-Baptiste Gernet et j'ai créé Topo après plus de dix ans dans le monde du vélo.",
     "parcours": [
       {
         "titre": "Élu local à Strasbourg",
-        "texte": "Il y a porté le développement du vélo et la conquête de nouveaux publics."
+        "texte": "J'y ai porté le développement du vélo et la conquête de nouveaux publics."
       },
       {
         "titre": "Cinq ans à la Fédération des Usagères et usagers de la Bicyclette",
-        "texte": "Formateur à l'Académie des mobilités actives, chef de projet d'Objectif Employeur Pro-Vélo (plus de 4 200 sites inscrits et plus de 1 000 employeurs labellisés), puis responsable de l'expertise."
+        "texte": "J'y ai été formateur à l'Académie des mobilités actives, responsable du programme Objectif Employeur Pro-Vélo (plus de 4 200 sites inscrits et plus de 1 000 employeurs labellisés), puis responsable de l'expertise."
       }
     ],
-    "partenaires": "Selon les missions, Topo s'associe à des partenaires spécialisés."
+    "partenaires": "Selon les missions, je m'associe à des partenaires spécialisés."
   },
   "premier_pas": {
     "label": "Premier pas",

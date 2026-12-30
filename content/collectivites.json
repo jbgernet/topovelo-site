@@ -123,15 +123,15 @@
     "texte": "Topo intervient sur une ou plusieurs de ces composantes, selon votre besoin : pour préparer un plan vélo ou un schéma cyclable, pour faire le bilan d'un plan qui s'achève, ou pour éclairer une décision. Quand la mission demande aussi une expertise d'aménagement, Topo s'associe à des bureaux d'études partenaires."
   },
   "fondateur": {
-    "label": "Le fondateur",
-    "titre": "Jean-Baptiste Gernet a plus de 10 ans d'expérience dans le développement du vélo, côté décideurs et côté associations d'usagers.",
-    "texte": "Élu local à Strasbourg, métropole pionnière en matière de vélo, il y a porté le développement du vélo et la conquête de nouveaux publics, une vision concrétisée dans le [plan d'actions pour les mobilités actives](https://www.strasbourg.eu/premiere-agglomeration-cyclable-de-france) concerté avec les communes de la métropole. Il a ensuite travaillé cinq ans à la Fédération des Usagères et usagers de la Bicyclette, comme formateur à l'Académie des mobilités actives, responsable du programme Objectif Employeur Pro-Vélo, puis responsable de l'expertise.",
-    "phrase": "Topo ne décide pas à votre place. Il vous aide à passer de « nous voulons plus de vélo » à « nous savons quoi faire en premier »."
+    "label": "À propos",
+    "titre": "J'ai été élu avant d'être consultant.",
+    "texte": "Je m'appelle Jean-Baptiste Gernet. À Strasbourg, j'ai porté le développement du vélo et le [plan d'actions pour les mobilités actives](https://www.strasbourg.eu/premiere-agglomeration-cyclable-de-france), concerté avec les communes de la métropole. J'ai ensuite travaillé cinq ans à la Fédération des Usagères et usagers de la Bicyclette, comme formateur à l'Académie des mobilités actives, responsable du programme Objectif Employeur Pro-Vélo, puis responsable de l'expertise.",
+    "phrase": "Je ne décide pas à votre place. Je vous aide à passer de « nous voulons plus de vélo » à « nous savons quoi faire en premier »."
   },
   "premier_pas": {
     "label": "Premier pas",
     "titre": "Parlons de votre territoire.",
-    "texte": "Quelques lignes suffisent pour dire où en est votre politique vélo. Jean-Baptiste Gernet vous répond avec de premières pistes : quelles questions se poser, par où commencer.",
+    "texte": "Quelques lignes suffisent pour dire où en est votre politique vélo. Je vous réponds avec de premières pistes : quelles questions se poser, par où commencer.",
     "bouton": "Laissez un message",
     "mention": "Sans engagement."
   }

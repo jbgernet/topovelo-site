@@ -679,9 +679,6 @@ collections:
         label: Texte
         widget: text
         hint: Une ligne vide crée un nouveau paragraphe. **mot** met en gras, [texte](adresse) crée un lien.
-      - name: phrase
-        label: Phrase
-        widget: text
     - name: premier_pas
       label: Premier pas
       widget: object
