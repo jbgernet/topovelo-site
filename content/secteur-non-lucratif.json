@@ -61,7 +61,7 @@
   },
   "offre": {
     "label": "Travailler ensemble",
-    "titre": "De la note de quelques pages à l'étude complète.",
+    "titre": "De la note de situation à l'étude complète.",
     "texte": "Le format dépend de votre question, de votre calendrier et de ce que vos membres peuvent apporter.",
     "formats": [
       {"nom": "Note de données", "texte": "Une question précise, les statistiques publiques disponibles, quelques graphiques que vous pouvez réutiliser dans vos supports."},
