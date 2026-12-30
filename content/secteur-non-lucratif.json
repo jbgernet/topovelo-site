@@ -65,7 +65,7 @@
     "texte": "Le format dépend de votre question, de votre calendrier et de ce que vos membres peuvent apporter.",
     "formats": [
       {"nom": "Note de données", "texte": "Une question précise, les statistiques publiques disponibles, quelques graphiques que vous pouvez réutiliser dans vos supports."},
-      {"nom": "Enquête auprès de votre réseau", "texte": "Un questionnaire diffusé par vos canaux, complété par des entretiens ou des groupes de discussion."},
+      {"nom": "Enquête auprès de votre écosystème", "texte": "Un questionnaire adressé à vos membres, à vos partenaires et à vos interlocuteurs, complété par des entretiens ou des groupes de discussion."},
       {"nom": "Étude complète", "texte": "L'ensemble de la démarche, jusqu'aux recommandations, avec une restitution pour vos membres ou une synthèse pour votre plaidoyer."}
     ]
   },
