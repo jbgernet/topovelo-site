@@ -6,7 +6,7 @@ body{margin:0;background:var(--papier);color:var(--ink);font:17px/1.6 "Fira Sans
 h1,h2,h3{font-family:Signika,"Fira Sans",sans-serif;font-weight:700;line-height:1.08;margin:0;color:inherit}
 a{color:inherit}
 .w{max-width:1240px;margin:0 auto;padding-inline:max(5vw,16px)}
-.btn{display:inline-flex;align-items:center;gap:10px;background:var(--trace);color:var(--ubac);font:700 17px Signika,sans-serif;padding:14px 22px;text-decoration:none;min-height:48px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--trace);color:var(--ink);font:700 17px Signika,sans-serif;padding:14px 22px;text-decoration:none;min-height:48px}
 .btn:hover{background:#f28a50}
 .mention{font:15px "Fira Sans Condensed",sans-serif;opacity:.85;margin-top:10px}
 
