@@ -27,7 +27,7 @@
   "etudes": {
     "label": "Les études",
     "titre": "Deux études complètes, à lire et à partager.",
-    "texte": "Jean-Baptiste Gernet les a écrites, seul ou à plusieurs, pour l'Académie des experts en mobilités actives (ADMA), un programme porté par la Fédération des Usagères et usagers de la Bicyclette et Rozo, et financé par les certificats d'économies d'énergie.",
+    "texte": "Jean-Baptiste Gernet les a écrites, seul ou à plusieurs, pour l'Académie des mobilités actives (ADMA), un programme porté par la Fédération des Usagères et usagers de la Bicyclette et Rozo, et financé par les certificats d'économies d'énergie.",
     "liste": [
       {
         "date": "Mai 2023, 151 pages",
@@ -35,7 +35,7 @@
         "question": "Que se passe-t-il avant, pendant et après un vol ?",
         "texte": "Un questionnaire auquel ont répondu 4 826 cyclistes, dont 2 843 victimes de vol, des groupes de discussion à Lyon et à Paris, l'observation de 1 044 vélos en stationnement et l'analyse des enquêtes nationales.\n\nParmi les victimes interrogées, 41 % se sont fait voler leur vélo dans un espace privé, et une sur trois a ensuite réduit ou arrêté sa pratique. La sécurité du stationnement se joue donc aussi à domicile, pas seulement dans la rue.",
         "methodes": "questionnaire, groupes de discussion, relevés de terrain, statistiques publiques",
-        "credit": "Rédaction : Clément Dusong, Jean-Baptiste Gernet, Nicolas Notin.",
+        "credit": "Rédaction : Clément Dusong, Jean-Baptiste Gernet, Nicolas Notin, pour l'Académie des mobilités actives (ADMA).",
         "image": "/secteur-non-lucratif/etudes/fub-adma-vol-de-velos-2023.jpg",
         "pdf": "/secteur-non-lucratif/etudes/fub-adma-vol-de-velos-2023.pdf",
         "lien_texte": "Lire l'étude (PDF, 12 Mo)"
@@ -46,7 +46,7 @@
         "question": "À quoi sert une aide à l'achat, et pour qui ?",
         "texte": "Une revue de la recherche internationale, l'analyse de 237 aides locales et des entretiens avec des territoires qui les ont mises en place.\n\nL'étude montre comment les conditions d'une aide (revenus, prix du vélo, achat local) servent des objectifs différents, et pourquoi l'aide seule ne suffit pas à installer une pratique. L'aide nationale a pris fin en février 2025, mais ces questions restent entières pour les collectivités qui financent encore l'achat de vélos.",
         "methodes": "revue de littérature, recensement et analyse de données, entretiens",
-        "credit": "Rédaction : Jean-Baptiste Gernet.",
+        "credit": "Rédaction : Jean-Baptiste Gernet, pour l'Académie des mobilités actives (ADMA).",
         "image": "/secteur-non-lucratif/etudes/adma-aides-achat-vae-2023.jpg",
         "pdf": "/secteur-non-lucratif/etudes/adma-aides-achat-vae-2023.pdf",
         "lien_texte": "Lire l'étude (PDF, 5 Mo)"
