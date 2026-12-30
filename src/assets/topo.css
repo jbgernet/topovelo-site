@@ -165,8 +165,8 @@ body > footer{margin-top:auto}
 @media (max-width:899.98px){
   .methode-chaine{padding-left:52px}
   .methode-chaine ul.verbes{grid-template-columns:1fr}
-  .methode-chaine .verbes li{padding-bottom:30px;min-height:118px} /* au moins 4 maillons par verbe */
-  .methode-chaine .verbes li:last-child{padding-bottom:0;min-height:120px}
+  .methode-chaine .verbes li{padding-bottom:30px;min-height:118px} /* au moins 3 maillons par verbe */
+  .methode-chaine .verbes li:last-child{padding-bottom:0;min-height:134px}
 }
 /* Carte de l'accueil sur mobile (18/12) : bandeau sous le bouton, le texte reste sur fond uni */
 @media(max-width:900px){
