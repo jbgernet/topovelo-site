@@ -328,7 +328,7 @@ nav ul a{white-space:nowrap}
 }
 
 /* Références (page Secteur non lucratif) */
-.refs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:24px;margin-top:32px;max-width:1000px}
+.refs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px;margin-top:32px;max-width:1000px}
 .refs article{display:grid;grid-template-columns:84px minmax(0,1fr);gap:16px;align-items:start;background:var(--papier);padding:18px}
 .refs img{display:block;width:100%;height:auto;border:1px solid rgba(27,74,74,.18)}
 .refs small,.refs .credit{font:500 14px/1.35 "Fira Sans Condensed",sans-serif}
@@ -337,3 +337,4 @@ nav ul a{white-space:nowrap}
 .refs p{margin:0 0 10px;font-size:15px}
 .refs a{font:700 16px Signika,sans-serif;color:var(--ubac)}
 .refs .credit{margin:10px 0 0;color:var(--ubac)}
+.etape .w .btn.btn-offre{margin-top:36px}

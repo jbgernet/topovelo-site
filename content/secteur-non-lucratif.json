@@ -53,12 +53,14 @@
         "nom": "Étude complète",
         "texte": "L'ensemble de la démarche, jusqu'aux recommandations, avec une restitution pour vos membres ou une synthèse pour votre plaidoyer."
       }
-    ]
+    ],
+    "bouton": "Réservez votre échange en visio",
+    "mention": "Échange offert de 30 minutes, sans engagement."
   },
   "references": {
     "label": "Références",
-    "titre": "Des méthodes déjà éprouvées.",
-    "texte": "Deux études écrites par Jean-Baptiste Gernet, seul ou à plusieurs, à la Fédération des Usagères et usagers de la Bicyclette, et un exemple de visualisation de données réalisé par Topo.",
+    "titre": "Deux sujets, deux façons d'enquêter.",
+    "texte": "Jean-Baptiste Gernet a écrit ces études, seul ou à plusieurs, lorsqu'il travaillait à la Fédération des Usagères et usagers de la Bicyclette.",
     "liste": [
       {
         "date": "Mai 2023, 151 pages",
@@ -77,15 +79,6 @@
         "image": "/secteur-non-lucratif/etudes/adma-aides-achat-vae-2023.jpg",
         "fichier": "/secteur-non-lucratif/etudes/adma-aides-achat-vae-2023.pdf",
         "lien_texte": "Lire l'étude (PDF, 5 Mo)"
-      },
-      {
-        "date": "Décembre 2026, graphique",
-        "nom": "Vol de vélos : qui porte plainte ?",
-        "texte": "Les données du ministère de l'Intérieur publiées depuis l'étude de 2023, réunies en un graphique lisible d'un coup d'œil.",
-        "credit": "Réalisation : Topo.",
-        "image": "/secteur-non-lucratif/vol-plainte-france-2026.png",
-        "fichier": "/secteur-non-lucratif/vol-plainte-france-2026.png",
-        "lien_texte": "Voir le graphique"
       }
     ]
   },

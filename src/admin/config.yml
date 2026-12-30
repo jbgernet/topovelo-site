@@ -591,6 +591,12 @@ collections:
         - name: texte
           label: Texte
           widget: text
+      - name: bouton
+        label: Texte du bouton
+        widget: string
+      - name: mention
+        label: Mention sous le bouton
+        widget: string
     - name: references
       label: Références
       widget: object
