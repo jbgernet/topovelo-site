@@ -269,6 +269,20 @@ collections:
         - name: prix
           label: Prix
           widget: string
+    - name: appel
+      label: Appel au milieu de la page
+      widget: object
+      collapsed: true
+      fields:
+      - name: titre
+        label: Titre
+        widget: string
+      - name: texte
+        label: Texte
+        widget: text
+      - name: bouton
+        label: Texte du bouton
+        widget: string
     - name: fondateur
       label: Le fondateur
       widget: object
@@ -385,6 +399,20 @@ collections:
         - name: texte
           label: Texte
           widget: text
+    - name: appel
+      label: Appel au milieu de la page
+      widget: object
+      collapsed: true
+      fields:
+      - name: titre
+        label: Titre
+        widget: string
+      - name: texte
+        label: Texte
+        widget: text
+      - name: bouton
+        label: Texte du bouton
+        widget: string
     - name: cas
       label: Cas d'usage
       widget: object
@@ -591,11 +619,19 @@ collections:
         - name: texte
           label: Texte
           widget: text
+    - name: appel
+      label: Appel au milieu de la page
+      widget: object
+      collapsed: true
+      fields:
+      - name: titre
+        label: Titre
+        widget: string
+      - name: texte
+        label: Texte
+        widget: text
       - name: bouton
         label: Texte du bouton
-        widget: string
-      - name: mention
-        label: Mention sous le bouton
         widget: string
     - name: references
       label: Références
@@ -702,23 +738,6 @@ collections:
       - name: chapo
         label: Chapô
         widget: text
-    - name: visio
-      label: Bloc « Échange en visio »
-      widget: object
-      collapsed: true
-      fields:
-      - name: label
-        label: Libellé (à côté du rond)
-        widget: string
-      - name: titre
-        label: Titre
-        widget: string
-      - name: texte
-        label: Texte
-        widget: text
-      - name: mention
-        label: Mention sous le texte
-        widget: string
     - name: message
       label: Bloc « Message »
       widget: object
@@ -749,7 +768,4 @@ collections:
       widget: text
     - name: bouton
       label: Texte du bouton
-      widget: string
-    - name: mention
-      label: Mention sous le bouton
       widget: string

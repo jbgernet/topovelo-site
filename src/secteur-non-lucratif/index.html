@@ -53,8 +53,7 @@
       {{#each offre.formats}}<div><h3>{{.nom}}</h3><p>{{.texte}}</p></div>
       {{/each}}
     </div>
-    <a class="btn btn-offre" href="/contact/" data-umami-event="cta-offre">{{= offre.bouton}} →</a>
-    <p class="mention">{{= offre.mention}}</p>
+{{> appel_milieu}}
   </div></section>
 
   <section class="etape lichen" id="references"><div class="w">
@@ -91,7 +90,7 @@
       <p class="km">{{= premier_pas.label}}</p>
       <h2>{{= premier_pas.titre}}</h2>
       <p>{{= premier_pas.texte}}</p>
-      <a class="btn" href="/contact/" data-umami-event="cta-appel">{{= premier_pas.bouton}} →</a>
+      <a class="btn" href="/contact/#message" data-umami-event="cta-appel">{{= premier_pas.bouton}} →</a>
       <p class="mention">{{= premier_pas.mention}}</p>
     </div>
   </section>

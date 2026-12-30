@@ -53,9 +53,12 @@
         "nom": "Étude complète",
         "texte": "L'ensemble de la démarche, jusqu'aux recommandations, avec une restitution pour vos membres ou une synthèse pour votre plaidoyer."
       }
-    ],
-    "bouton": "Réservez votre échange en visio",
-    "mention": "Échange offert de 30 minutes, sans engagement."
+    ]
+  },
+  "appel": {
+    "titre": "Une question à éclairer ?",
+    "texte": "Décrivez-la en quelques lignes. Jean-Baptiste Gernet vous répond sous deux jours ouvrés.",
+    "bouton": "Laissez un message"
   },
   "references": {
     "label": "Références",
@@ -90,9 +93,9 @@
   },
   "premier_pas": {
     "label": "Premier pas",
-    "titre": "30 minutes pour parler de votre question avec Jean-Baptiste Gernet.",
-    "texte": "Il écoute ce que vous cherchez à savoir ou à démontrer, puis partage de premières pistes : les données qui existent déjà, celles qui manquent, le format qui convient.",
-    "bouton": "Réservez votre échange en visio",
-    "mention": "Échange offert de 30 minutes, sans engagement."
+    "titre": "Parlons de votre question.",
+    "texte": "Quelques lignes suffisent pour dire ce que vous cherchez à savoir ou à démontrer. Jean-Baptiste Gernet vous répond avec de premières pistes : les données qui existent déjà, celles qui manquent, le format qui convient.",
+    "bouton": "Laissez un message",
+    "mention": "Réponse sous deux jours ouvrés, sans engagement."
   }
 }

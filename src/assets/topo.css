@@ -337,4 +337,13 @@ nav ul a{white-space:nowrap}
 .refs p{margin:0 0 10px;font-size:15px}
 .refs a{font:700 16px Signika,sans-serif;color:var(--ubac)}
 .refs .credit{margin:10px 0 0;color:var(--ubac)}
-.etape .w .btn.btn-offre{margin-top:36px}
+
+/* Appel au milieu des pages cibles (30/12) : une bifurcation du tracé mène au bloc.
+   54 px = distance entre l'axe du tracé (--g + 18px) et le contenu (--g + 72px) */
+.appel{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 40px;align-items:center;max-width:1000px;margin-top:56px;padding:clamp(24px,3vw,36px) clamp(22px,3vw,40px);background:var(--ubac);color:var(--papier);border-left:6px solid var(--trace)}
+.appel::before{content:"";position:absolute;z-index:1;right:100%;top:50%;transform:translateY(-50%);width:60px;height:6px;background:var(--trace)}
+.appel p{margin:0;max-width:46ch;text-wrap:pretty}
+.appel .appel-titre{font:700 clamp(24px,2.6vw,32px)/1.15 Signika,sans-serif;margin-bottom:8px}
+.etape .appel .btn{margin-top:0;font-size:19px;padding:16px 26px;white-space:nowrap}
+@media(max-width:760px){.appel{grid-template-columns:1fr}.etape .appel .btn{justify-content:center}}
+@media(min-width:1000px){#offre > .w > .appel{grid-column:1 / -1;grid-row:7}}
