@@ -62,7 +62,7 @@
   "offre": {
     "label": "Travailler ensemble",
     "titre": "De la note de situation à l'étude complète.",
-    "texte": "Le format dépend de votre question, de votre calendrier et de ce que vos membres peuvent apporter.",
+    "texte": "Le format dépend de votre question, de votre calendrier et des personnes à interroger : vos membres, vos partenaires ou des acteurs extérieurs à votre organisation.",
     "formats": [
       {"nom": "Note de données", "texte": "Une question précise, les statistiques publiques disponibles, quelques graphiques que vous pouvez réutiliser dans vos supports."},
       {"nom": "Enquête auprès de votre écosystème", "texte": "Un questionnaire adressé à vos membres, à vos partenaires et à vos interlocuteurs, complété par des entretiens ou des groupes de discussion."},
