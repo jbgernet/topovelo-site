@@ -318,11 +318,34 @@ body > footer{margin-top:auto}
 nav ul a{white-space:nowrap}
 @media(max-width:1000px){nav ul{gap:18px}}
 
-/* Menu sur téléphone (22/12) : les liens passent sous le logo au lieu d'être masqués */
-@media(max-width:700px){
+/* Menu sur téléphone et tablette : les liens passent sous le logo au lieu d'être masqués ou serrés */
+@media(max-width:960px){
   nav{flex-wrap:wrap;row-gap:10px;padding-block:16px 12px}
   nav ul,nav ul li:not(:last-child){display:flex}
   nav ul{width:100%;gap:6px 20px;flex-wrap:wrap;font-size:16px}
   nav ul li:last-child{display:none}
   nav ul a{padding-block:6px}
 }
+
+/* Références (page Secteur non lucratif) */
+.refs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px;margin-top:32px;max-width:1000px}
+.refs article{display:grid;grid-template-columns:84px minmax(0,1fr);gap:16px;align-items:start;background:var(--papier);padding:18px}
+.refs img{display:block;width:100%;height:auto;border:1px solid rgba(27,74,74,.18)}
+.refs small,.refs .credit{font:500 14px/1.35 "Fira Sans Condensed",sans-serif}
+.refs small{color:var(--argile)}
+.refs h3{font-size:20px;line-height:1.2;color:var(--ubac);margin:4px 0 8px}
+.refs p{margin:0 0 10px;font-size:15px}
+.refs a{font:700 16px Signika,sans-serif;color:var(--ubac)}
+.refs .credit{margin:10px 0 0;color:var(--ubac)}
+
+/* Appel au milieu des pages cibles (30/12) : une bifurcation du tracé mène au bloc.
+   54 px = distance entre l'axe du tracé (--g + 18px) et le contenu (--g + 72px) */
+.appel{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 40px;align-items:center;max-width:1000px;margin-top:56px;padding:clamp(24px,3vw,36px) clamp(22px,3vw,40px);background:var(--ubac);color:var(--papier);border-left:6px solid var(--trace)}
+.appel::before{content:"";position:absolute;z-index:1;right:100%;top:50%;transform:translateY(-50%);width:60px;height:6px;background:var(--trace)}
+.appel p{margin:0;max-width:46ch;text-wrap:pretty}
+.appel .appel-titre{font:700 clamp(24px,2.6vw,32px)/1.15 Signika,sans-serif;max-width:none;text-wrap:balance}
+.etape .appel .btn{margin-top:0;font-size:19px;padding:16px 26px;white-space:nowrap}
+@media(max-width:760px){.appel{grid-template-columns:1fr}.etape .appel .btn{justify-content:center}}
+@media(min-width:1000px){#offre > .w > .appel{grid-column:1 / -1;grid-row:7}}
+
+#references h2{max-width:30ch;text-wrap:balance}

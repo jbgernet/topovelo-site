@@ -1,13 +1,13 @@
 {
   "seo": {
     "titre": "Vélo en entreprise : par où commencer ? | Topo, stratégies vélo",
-    "description": "Diagnostic mobilité vélo et plan d'action chiffré pour les sites de 50 personnes et plus. Premier appel de 30 minutes offert."
+    "description": "Diagnostic mobilité vélo et plan d'action chiffré pour les sites de 50 personnes et plus. Des actions adaptées aux trajets réels de vos équipes."
   },
   "haut": {
     "titre": "Vélo en entreprise : par où commencer ?",
     "chapo": "Votre direction sait que le vélo peut faire du bien : à vos équipes, au fonctionnement quotidien de votre site, à votre territoire. Reste à savoir quoi faire, pour qui, dans quel ordre et à quel coût.",
-    "bouton": "Réservez votre échange en visio pour voir ensemble par où commencer",
-    "mention": "Échange offert de 30 minutes, sans engagement."
+    "bouton": "Laissez un message pour voir ensemble par où commencer",
+    "mention": "Sans engagement."
   },
   "situation": {
     "label": "Votre situation",
@@ -59,6 +59,10 @@
       }
     ]
   },
+  "appel": {
+    "titre": "Quel format pour votre site ?",
+    "bouton": "Laissez un message"
+  },
   "fondateur": {
     "label": "Le fondateur",
     "titre": "Jean-Baptiste Gernet, fondateur de Topo, a connu les deux côtés de la décision.",
@@ -67,9 +71,9 @@
   },
   "premier_pas": {
     "label": "Premier pas",
-    "titre": "30 minutes pour parler de votre situation avec Jean-Baptiste Gernet.",
-    "texte": "Il écoute où vous en êtes, puis vous donne des premières pistes concrètes pour savoir par où démarrer. À quoi pourrait ressembler un diagnostic mobilité vélo pour votre site ?",
-    "bouton": "Réservez votre échange en visio",
-    "mention": "Échange offert de 30 minutes, sans engagement."
+    "titre": "Parlons de votre situation.",
+    "texte": "Quelques lignes suffisent pour dire où vous en êtes. Jean-Baptiste Gernet vous répond avec de premières pistes concrètes pour savoir par où démarrer, et ce à quoi pourrait ressembler un diagnostic mobilité vélo pour votre site.",
+    "bouton": "Laissez un message",
+    "mention": "Sans engagement."
   }
 }

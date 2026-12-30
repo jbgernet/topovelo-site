@@ -48,6 +48,7 @@
       {{#each approche.composantes}}<div><small>{{.verbe}}</small><h3>{{.nom}}</h3><p>{{.texte}}</p></div>
       {{/each}}
     </div>
+{{> appel_milieu}}
   </div></section>
 
   <section class="etape lichen" id="cas"><div class="w">
@@ -92,7 +93,7 @@
       <p class="km">{{= premier_pas.label}}</p>
       <h2>{{= premier_pas.titre}}</h2>
       <p>{{= premier_pas.texte}}</p>
-      <a class="btn" href="/contact/" data-umami-event="cta-appel">{{= premier_pas.bouton}} →</a>
+      <a class="btn" href="/contact/#message" data-umami-event="cta-appel">{{= premier_pas.bouton}} →</a>
       <p class="mention">{{= premier_pas.mention}}</p>
     </div>
   </section>

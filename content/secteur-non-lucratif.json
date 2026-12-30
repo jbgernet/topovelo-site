@@ -1,0 +1,100 @@
+{
+  "seo": {
+    "titre": "Études vélo pour les associations, fédérations et réseaux d'élus | Topo, stratégies vélo",
+    "description": "Enquêtes, entretiens, analyse de données : Topo produit des connaissances sur le vélo pour vos membres et votre plaidoyer. Deux études complètes à télécharger."
+  },
+  "haut": {
+    "titre": "Des connaissances solides, pour vos membres et votre plaidoyer.",
+    "chapo": "Votre organisation a besoin de comprendre un sujet avant d'en parler. Topo produit des études qui donnent à vos membres des repères clairs pour agir, et à votre plaidoyer des faits vérifiables.",
+    "bouton": "Laissez un message"
+  },
+  "situation": {
+    "label": "Votre situation",
+    "titre": "Vos membres ont des questions. Votre plaidoyer a besoin de réponses étayées.",
+    "texte": "Vos membres connaissent le terrain, mais chacun n'en voit qu'une partie. Les chiffres qui circulent sont souvent anciens, mal sourcés ou impossibles à comparer. Et votre équipe a rarement le temps de mener l'enquête.\n\nTopo rassemble ce que l'on sait déjà, va chercher ce qui manque, et en tire des connaissances que vos membres peuvent s'approprier et que votre plaidoyer peut citer."
+  },
+  "approche": {
+    "label": "L'approche",
+    "titre": "Des chiffres pour mesurer, des voix pour comprendre.",
+    "texte": "Les données montrent l'ampleur d'un phénomène. Pour en saisir les raisons, il faut écouter les personnes qui le vivent. Topo croise les méthodes quantitatives et qualitatives pour éclairer vos choix et donner du poids à vos prises de position.",
+    "verbes": [
+      {
+        "verbe": "Écouter",
+        "texte": "Des entretiens et des groupes de discussion avec les personnes concernées."
+      },
+      {
+        "verbe": "Mesurer",
+        "texte": "Des questionnaires diffusés par votre réseau, des relevés de terrain, des statistiques publiques."
+      },
+      {
+        "verbe": "Comprendre",
+        "texte": "Une analyse croisée, nourrie par la recherche et les comparaisons internationales."
+      },
+      {
+        "verbe": "Planifier",
+        "texte": "Des recommandations hiérarchisées, utiles à vos membres ou à votre plaidoyer."
+      }
+    ]
+  },
+  "offre": {
+    "label": "Travailler ensemble",
+    "titre": "De la note de situation à l'étude complète.",
+    "texte": "Le format dépend de votre question, de votre calendrier et des personnes à interroger : vos membres, vos partenaires ou des acteurs extérieurs à votre organisation.",
+    "formats": [
+      {
+        "nom": "Note de situation",
+        "texte": "Une question précise, éclairée par les statistiques publiques, vos propres données et la réglementation : une synthèse claire et opérationnelle, avec des visualisations de données percutantes et réutilisables."
+      },
+      {
+        "nom": "Enquête auprès de votre écosystème",
+        "texte": "Un questionnaire adressé à vos membres, à vos partenaires et à vos interlocuteurs, complété par des entretiens ou des groupes de discussion."
+      },
+      {
+        "nom": "Étude complète",
+        "texte": "L'ensemble de la démarche, jusqu'aux recommandations, avec une restitution pour vos membres ou une synthèse pour votre plaidoyer."
+      }
+    ]
+  },
+  "appel": {
+    "titre": "Un sujet à explorer ensemble ?",
+    "bouton": "Laissez un message"
+  },
+  "references": {
+    "label": "Références",
+    "titre": "Deux études produites au sein de l'Académie des mobilités actives (ADMA).",
+    "texte": "Jean-Baptiste Gernet a écrit ces études, seul ou à plusieurs, lorsqu'il travaillait à la Fédération des Usagères et usagers de la Bicyclette.",
+    "liste": [
+      {
+        "date": "Mai 2023, 151 pages",
+        "nom": "Le vol de vélos en France",
+        "texte": "Un questionnaire auquel ont répondu 4 826 cyclistes, des groupes de discussion, des relevés de terrain et l'analyse des enquêtes nationales.",
+        "credit": "Rédaction : Clément Dusong, Jean-Baptiste Gernet, Nicolas Notin, pour l'Académie des mobilités actives (ADMA).",
+        "image": "/secteur-non-lucratif/etudes/fub-adma-vol-de-velos-2023.jpg",
+        "fichier": "/secteur-non-lucratif/etudes/fub-adma-vol-de-velos-2023.pdf",
+        "lien_texte": "Lire l'étude (PDF, 12 Mo)"
+      },
+      {
+        "date": "Mars 2023, 34 pages",
+        "nom": "Les aides à l'achat de vélos à assistance électrique",
+        "texte": "Une revue de la recherche internationale, un panorama de 237 aides locales recensées, et des entretiens avec des territoires qui les ont mises en place.",
+        "credit": "Rédaction : Jean-Baptiste Gernet, pour l'Académie des mobilités actives (ADMA).",
+        "image": "/secteur-non-lucratif/etudes/adma-aides-achat-vae-2023.jpg",
+        "fichier": "/secteur-non-lucratif/etudes/adma-aides-achat-vae-2023.pdf",
+        "lien_texte": "Lire l'étude (PDF, 5 Mo)"
+      }
+    ]
+  },
+  "fondateur": {
+    "label": "Le fondateur",
+    "titre": "Jean-Baptiste Gernet connaît le monde associatif du vélo de l'intérieur.",
+    "texte": "Il a travaillé cinq ans à la Fédération des Usagères et usagers de la Bicyclette, comme formateur à l'Académie des mobilités actives, responsable du programme Objectif Employeur Pro-Vélo, puis responsable de l'expertise. Auparavant, il a été élu local à Strasbourg, où il a porté le développement du vélo.",
+    "phrase": "Il sait ce qu'une fédération attend d'une étude, et ce qui la rend utile face à des décideurs."
+  },
+  "premier_pas": {
+    "label": "Premier pas",
+    "titre": "Parlons de votre question.",
+    "texte": "Quelques lignes suffisent pour dire ce que vous cherchez à savoir ou à démontrer. Jean-Baptiste Gernet vous répond avec de premières pistes : les données qui existent déjà, celles qui manquent, le format qui convient.",
+    "bouton": "Laissez un message",
+    "mention": "Sans engagement."
+  }
+}

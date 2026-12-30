@@ -62,7 +62,7 @@ for f in SRC.rglob("*"):
         txt = f.read_text()
         for _ in range(3):
             txt = re.sub(r"\{\{> (\w+)\}\}", lambda m: parts[m.group(1).upper()], txt)
-        page = re.search(r"\{\{@ (\w+)\}\}\n?", txt)
+        page = re.search(r"\{\{@ ([\w-]+)\}\}\n?", txt)
         if page:
             txt = txt.replace(page.group(0), "")
             txt = contenu(txt, json.loads((ROOT / "content" / f"{page.group(1)}.json").read_text()))

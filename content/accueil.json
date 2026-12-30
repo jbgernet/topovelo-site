@@ -31,9 +31,9 @@
       },
       {
         "nom": "Secteur non lucratif",
-        "texte": "Des preuves solides pour votre plaidoyer. Des études rigoureuses, de la donnée et la diffusion de connaissances jusqu'aux recommandations.",
-        "lien_texte": "En parler",
-        "lien": "/contact/"
+        "texte": "Des connaissances solides, pour vos membres et votre plaidoyer. Des enquêtes, des entretiens et de la donnée, jusqu'aux recommandations.",
+        "lien_texte": "Découvrir l'offre",
+        "lien": "/secteur-non-lucratif/"
       }
     ]
   },
@@ -78,8 +78,8 @@
   },
   "premier_pas": {
     "label": "Premier pas",
-    "titre": "30 minutes pour parler de votre projet.",
-    "bouton": "Réservez votre échange en visio",
-    "mention": "Échange offert de 30 minutes, sans engagement."
+    "titre": "Parlons de votre projet.",
+    "bouton": "Laissez un message",
+    "mention": "Sans engagement."
   }
 }
