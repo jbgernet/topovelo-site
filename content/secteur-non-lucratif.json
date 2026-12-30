@@ -64,7 +64,7 @@
     "titre": "De la note de situation à l'étude complète.",
     "texte": "Le format dépend de votre question, de votre calendrier et des personnes à interroger : vos membres, vos partenaires ou des acteurs extérieurs à votre organisation.",
     "formats": [
-      {"nom": "Note de situation", "texte": "Une question précise, les statistiques publiques disponibles, quelques graphiques que vous pouvez réutiliser dans vos supports."},
+      {"nom": "Note de situation", "texte": "Une question précise, éclairée par les statistiques publiques ou par les données que votre organisation détient déjà. Vous obtenez des visualisations percutantes, prêtes à réutiliser dans vos publications, vos présentations et votre plaidoyer."},
       {"nom": "Enquête auprès de votre écosystème", "texte": "Un questionnaire adressé à vos membres, à vos partenaires et à vos interlocuteurs, complété par des entretiens ou des groupes de discussion."},
       {"nom": "Étude complète", "texte": "L'ensemble de la démarche, jusqu'aux recommandations, avec une restitution pour vos membres ou une synthèse pour votre plaidoyer."}
     ]
