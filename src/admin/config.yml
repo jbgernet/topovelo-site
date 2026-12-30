@@ -277,9 +277,6 @@ collections:
       - name: titre
         label: Titre
         widget: string
-      - name: texte
-        label: Texte
-        widget: text
       - name: bouton
         label: Texte du bouton
         widget: string
@@ -407,9 +404,6 @@ collections:
       - name: titre
         label: Titre
         widget: string
-      - name: texte
-        label: Texte
-        widget: text
       - name: bouton
         label: Texte du bouton
         widget: string
@@ -627,9 +621,6 @@ collections:
       - name: titre
         label: Titre
         widget: string
-      - name: texte
-        label: Texte
-        widget: text
       - name: bouton
         label: Texte du bouton
         widget: string

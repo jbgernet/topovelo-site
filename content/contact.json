@@ -1,7 +1,7 @@
 {
   "seo": {
     "titre": "Laissez un message | Topo, stratégies vélo",
-    "description": "Décrivez votre situation en quelques lignes : Jean-Baptiste Gernet vous répond sous deux jours ouvrés."
+    "description": "Décrivez votre situation en quelques lignes à Jean-Baptiste Gernet, fondateur de Topo."
   },
   "haut": {
     "titre": "Parlons de votre situation.",
@@ -10,7 +10,7 @@
   "message": {
     "label": "Contact",
     "titre": "Laissez un message.",
-    "texte": "Jean-Baptiste Gernet vous répond sous deux jours ouvrés.",
+    "texte": "Jean-Baptiste Gernet vous répond dans tous les cas.",
     "donnees": "Vos données servent uniquement à vous répondre. Elles ne sont ni revendues ni utilisées pour de la prospection. Formulaire opéré par Tally (Belgique), données hébergées en Europe."
   }
 }

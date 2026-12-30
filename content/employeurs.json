@@ -7,7 +7,7 @@
     "titre": "Vélo en entreprise : par où commencer ?",
     "chapo": "Votre direction sait que le vélo peut faire du bien : à vos équipes, au fonctionnement quotidien de votre site, à votre territoire. Reste à savoir quoi faire, pour qui, dans quel ordre et à quel coût.",
     "bouton": "Laissez un message pour voir ensemble par où commencer",
-    "mention": "Réponse sous deux jours ouvrés, sans engagement."
+    "mention": "Sans engagement."
   },
   "situation": {
     "label": "Votre situation",
@@ -61,7 +61,6 @@
   },
   "appel": {
     "titre": "Quel format pour votre site ?",
-    "texte": "Décrivez votre situation en quelques lignes. Jean-Baptiste Gernet vous répond sous deux jours ouvrés.",
     "bouton": "Laissez un message"
   },
   "fondateur": {
@@ -75,6 +74,6 @@
     "titre": "Parlons de votre situation.",
     "texte": "Quelques lignes suffisent pour dire où vous en êtes. Jean-Baptiste Gernet vous répond avec de premières pistes concrètes pour savoir par où démarrer, et ce à quoi pourrait ressembler un diagnostic mobilité vélo pour votre site.",
     "bouton": "Laissez un message",
-    "mention": "Réponse sous deux jours ouvrés, sans engagement."
+    "mention": "Sans engagement."
   }
 }

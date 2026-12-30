@@ -56,8 +56,7 @@
     ]
   },
   "appel": {
-    "titre": "Une question à éclairer ?",
-    "texte": "Décrivez-la en quelques lignes. Jean-Baptiste Gernet vous répond sous deux jours ouvrés.",
+    "titre": "Un sujet à explorer ensemble ?",
     "bouton": "Laissez un message"
   },
   "references": {
@@ -96,6 +95,6 @@
     "titre": "Parlons de votre question.",
     "texte": "Quelques lignes suffisent pour dire ce que vous cherchez à savoir ou à démontrer. Jean-Baptiste Gernet vous répond avec de premières pistes : les données qui existent déjà, celles qui manquent, le format qui convient.",
     "bouton": "Laissez un message",
-    "mention": "Réponse sous deux jours ouvrés, sans engagement."
+    "mention": "Sans engagement."
   }
 }

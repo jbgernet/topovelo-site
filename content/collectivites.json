@@ -71,7 +71,6 @@
   },
   "appel": {
     "titre": "Par où commencer sur votre territoire ?",
-    "texte": "Dites en quelques lignes ce que vous cherchez à mesurer ou à décider. Jean-Baptiste Gernet vous répond sous deux jours ouvrés.",
     "bouton": "Laissez un message"
   },
   "cas": {
@@ -134,6 +133,6 @@
     "titre": "Parlons de votre territoire.",
     "texte": "Quelques lignes suffisent pour dire où en est votre politique vélo. Jean-Baptiste Gernet vous répond avec de premières pistes : quelles questions se poser, par où commencer.",
     "bouton": "Laissez un message",
-    "mention": "Réponse sous deux jours ouvrés, sans engagement."
+    "mention": "Sans engagement."
   }
 }
