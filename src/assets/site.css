@@ -1,5 +1,5 @@
 /* Topo — site. Jetons : tokens.css (charte Topo, déc. 2026). */
-@import url("https://fonts.googleapis.com/css2?family=Fira+Sans+Condensed:wght@400&family=Fira+Sans:ital,wght@0,400;0,700;1,400&family=Signika:wght@400;700&display=swap");
+@import url("polices.css");
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; }

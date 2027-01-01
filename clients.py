@@ -4,7 +4,7 @@ Les sources en clair (clients/) ne doivent JAMAIS être publiées dans le dépô
 import json, pathlib, subprocess, tempfile, shutil
 ROOT = pathlib.Path(__file__).parent
 CL = ROOT / "clients"
-css = (ROOT/"src/assets/tokens.css").read_text() + (ROOT/"src/assets/site.css").read_text()
+css = (ROOT/"src/assets/tokens.css").read_text() + (ROOT/"src/assets/site.css").read_text().replace('@import url("polices.css");', "")
 logo = (ROOT/"src/assets/topo_horizontal_couleur.svg").read_text()
 cfg = json.loads((CL/"clients.json").read_text())
 salt = json.loads((CL/"staticrypt-salt.json").read_text())["salt"]
@@ -13,7 +13,7 @@ for cid, c in cfg.items():
     page = f"""<!doctype html><html lang="fr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
 <title>Topo — {c['nom']}</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Signika:wght@400;700&family=Fira+Sans:wght@400;500;700&family=Fira+Sans+Condensed:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://topovelo.fr/assets/polices.css">
 <style>{css}</style></head><body>
 <header class="entete"><div class="conteneur" style="padding-top:16px;padding-bottom:16px"><div style="width:220px">{logo}</div></div></header>
 <main>{body}</main>
