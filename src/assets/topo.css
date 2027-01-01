@@ -330,3 +330,5 @@ nav ul a{white-space:nowrap}
 @media(min-width:1000px){#offre > .w > .appel{grid-column:1 / -1;grid-row:7}}
 
 #references h2{max-width:30ch;text-wrap:balance}
+.a-fournir{background:var(--trace);color:var(--ink);font-weight:700;padding:2px 6px}
+.legal a{overflow-wrap:anywhere}
